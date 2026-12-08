@@ -1,1 +1,755 @@
-{"updated":"2026-12-08 (초기 확인 자료)","status":["자동 수집 실행 전"],"items":[{"brand":"PORTER CLASSIC","type":"룩북","title":"2026 AUTUMN & WINTER","url":"https://porterclassic.com/","note":"공식 시즌 컬렉션"},{"brand":"THE REAL McCOY’S","type":"신상품·입고","title":"10 OZ. LOOPWHEEL SWEAT PANTS","note":"공식 신상품 목록 · ¥29,700","url":"https://therealmccoys.jp/"},{"brand":"Drake’s","type":"발매 일정","title":"Drake’s by Keiji Kaneko","date":"2026-12-03 공개 소식","url":"https://us.drakes.com/"},{"brand":"OLD JOE","type":"신상품·입고","title":"NOTCHED-RAPEL GENTS BLAZER","note":"한국 공식몰 등록 상품 · ₩1,601,000 (신규 입고일 미확인)","url":"https://korea.oldjoe.jp/"}]}
+{
+  "updated": "2026-12-08T03:54:59.099902+00:00",
+  "status": [
+    "OLD JOE: 링크 2개",
+    "PORTER CLASSIC: 링크 40개",
+    "THE REAL McCOY’S: 수집 실패 (URLError)",
+    "BUZZ Rickson’s: 링크 16개",
+    "Drake’s: 링크 40개",
+    "Generique: 링크 4개"
+  ],
+  "items": [
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "COLLECTION",
+      "url": "https://oldjoe.jp/collection/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "인스타그램",
+      "title": "INSTAGRAM",
+      "url": "https://www.instagram.com/oldjoebrand/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "신상품·입고",
+      "title": "NOTCHED-RAPEL GENTS BLAZER",
+      "note": "한국 공식몰 등록 상품 · ₩1,601,000 (신규 입고일 미확인)",
+      "url": "https://korea.oldjoe.jp/"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "ALL",
+      "url": "https://porterclassic.com/collections/men_all",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "COAT＆JACKET",
+      "url": "https://porterclassic.com/collections/men_coat-jacket",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "VEST",
+      "url": "https://porterclassic.com/collections/men_vest",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "KNIT",
+      "url": "https://porterclassic.com/collections/men_knit",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SHIRT",
+      "url": "https://porterclassic.com/collections/men_shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "T-SHIRT & C/S",
+      "url": "https://porterclassic.com/collections/men_t-shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "PANTS",
+      "url": "https://porterclassic.com/collections/men_pants",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SHORTS",
+      "url": "https://porterclassic.com/collections/men_shorts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "OTHERS",
+      "url": "https://porterclassic.com/collections/men_others",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "ALL",
+      "url": "https://porterclassic.com/collections/women_all",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "COAT＆JACKET",
+      "url": "https://porterclassic.com/collections/women_coat-jacket",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "VEST",
+      "url": "https://porterclassic.com/collections/women_vest",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "KNIT",
+      "url": "https://porterclassic.com/collections/women_knit",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SHIRT",
+      "url": "https://porterclassic.com/collections/women_shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "DRESS",
+      "url": "https://porterclassic.com/collections/women_dress",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "T-SHIRT & C/S",
+      "url": "https://porterclassic.com/collections/women_t-shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "PANTS",
+      "url": "https://porterclassic.com/collections/women_pants",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SHORTS",
+      "url": "https://porterclassic.com/collections/women_shorts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SKIRT",
+      "url": "https://porterclassic.com/collections/women_skirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "OTHERS",
+      "url": "https://porterclassic.com/collections/womenswear-others",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "ALL",
+      "url": "https://porterclassic.com/collections/accessory_all",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "BERET",
+      "url": "https://porterclassic.com/collections/beret",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "CAP",
+      "url": "https://porterclassic.com/collections/cap",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "HAT",
+      "url": "https://porterclassic.com/collections/hat",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SUNGLASSES",
+      "url": "https://porterclassic.com/collections/sunglasses",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SHOES",
+      "url": "https://porterclassic.com/collections/shoes",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "SCARF",
+      "url": "https://porterclassic.com/collections/scarf",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "STOLE",
+      "url": "https://porterclassic.com/collections/stole",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "TIE",
+      "url": "https://porterclassic.com/collections/tie",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "LEATHER GOODS",
+      "url": "https://porterclassic.com/collections/leather-goods",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "OTHERS",
+      "url": "https://porterclassic.com/collections/accessory_others",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "ALL",
+      "url": "https://porterclassic.com/collections/jewelry_all",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "CHAIN",
+      "url": "https://porterclassic.com/collections/chain",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "RINGS",
+      "url": "https://porterclassic.com/collections/rings",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "BRACELETS",
+      "url": "https://porterclassic.com/collections/bracelets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "NECKLACES",
+      "url": "https://porterclassic.com/collections/necklaces",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "PINS",
+      "url": "https://porterclassic.com/collections/pins",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "CHARMS",
+      "url": "https://porterclassic.com/collections/charms",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "CUFFLINKS",
+      "url": "https://porterclassic.com/collections/cufflinks",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "WATCHES",
+      "url": "https://porterclassic.com/collections/watches",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "룩북",
+      "title": "2026 AUTUMN & WINTER",
+      "url": "https://porterclassic.com/",
+      "note": "공식 시즌 컬렉션"
+    },
+    {
+      "brand": "THE REAL McCOY’S",
+      "type": "신상품·입고",
+      "title": "10 OZ. LOOPWHEEL SWEAT PANTS",
+      "note": "공식 신상품 목록 · ¥29,700",
+      "url": "https://therealmccoys.jp/"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "신상품·입고",
+      "title": "2026年12月7日再入荷 / Lot No. BR14920 / Type MA-1 SLENDER ORIGINAL SPEC. “BUZZ RICKSON MFG. CO.”",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000536/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "신상품·입고",
+      "title": "2026年12月3日再入荷 / Lot No. BR14146 / PEA-COAT “LONG MODEL WOOL LINING NAVAL CLOTHING FACTORY”",
+      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000581/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "BUZZ RICKSON’S（バズリクソンズ）の2025年新作カタログが完成いたしました。それに伴っ",
+      "url": "https://www.instagram.com/p/DNF5_znzTWG/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【ミリタリ名作ブーツM-43】がアッ",
+      "url": "https://www.instagram.com/p/DCtFU9MzqGa/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【B-15&A-11の教科書】がアッ",
+      "url": "https://www.instagram.com/p/DB1JSKyTEne/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【超激レア！！スカジャン】がアップさ",
+      "url": "https://www.instagram.com/p/DAa-Um0TdTL/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾特別編がアップされました。 上野 H",
+      "url": "https://www.instagram.com/p/C_U83yZvP74/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "BUZZ RICKSON’S（バズリクソンズ）の2024年新作カタログが完成いたしました。それに伴い",
+      "url": "https://www.instagram.com/p/C-H4hxXPZnd/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【A-2エイジング品評会】がアップさ",
+      "url": "https://www.instagram.com/p/C4ShL48Pexy/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【A-2温暖化計画！】がアップされま",
+      "url": "https://www.instagram.com/p/C22KPTGvE7H/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【ブラックミリタリーの魅力】がアップ",
+      "url": "https://www.instagram.com/p/C1LKXkePFQ-/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "【BR15317/JACKET, FLYING, LIGHT TYPE L-2 REED PRODU",
+      "url": "https://www.instagram.com/p/CzwQ7s_vZAR/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾【微差を楽しめ！A-2デイテールの見",
+      "url": "https://www.instagram.com/p/CzwPfNgv7Vt/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "인스타그램",
+      "title": "@clutchmagazinejapan フライトジャケット塾特別編がアップされました。 大阪 ヒ",
+      "url": "https://www.instagram.com/p/Cx5WNA_PqYV/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "신상품·입고",
+      "title": "#NEW ARRIVAL",
+      "url": "https://www.toyo-enterprise.co.jp/tag/new-arrival/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BUZZ Rickson’s",
+      "type": "룩북",
+      "title": "#WILLIAM GIBSON COLLECTION",
+      "url": "https://www.toyo-enterprise.co.jp/tag/william-gibson-collection/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "New In",
+      "url": "https://www.drakes.com/collections/new-in",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Coats & Jackets",
+      "url": "https://www.drakes.com/collections/latest-coats-jackets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Games",
+      "url": "https://www.drakes.com/collections/latest-games",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Shirts",
+      "url": "https://www.drakes.com/collections/latest-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Knitwear",
+      "url": "https://www.drakes.com/collections/latest-knitwear",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Trousers",
+      "url": "https://www.drakes.com/collections/latest-trousers",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Footwear",
+      "url": "https://www.drakes.com/collections/latest-footwear",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Polos & Sweatshirts",
+      "url": "https://www.drakes.com/collections/latest-polos-sweatshirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "T-Shirts",
+      "url": "https://www.drakes.com/collections/latest-t-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Accessories",
+      "url": "https://www.drakes.com/collections/latest-accessories",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Ties",
+      "url": "https://www.drakes.com/collections/latest-ties",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Bundles",
+      "url": "https://www.drakes.com/collections/bundles",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Gift Cards",
+      "url": "https://www.drakes.com/collections/gift-cards",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Drake’s by Keiji Kaneko",
+      "url": "https://www.drakes.com/collections/drake-s-by-keiji-kaneko",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Drake's and New Balance",
+      "url": "https://www.drakes.com/collections/drakes-and-new-balance",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "The Mountaineering Collection",
+      "url": "https://www.drakes.com/collections/the-mountaineering-collection",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "The Winter Collection",
+      "url": "https://www.drakes.com/collections/the-winter-lookbook",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "The Autumn Collection: Part Two",
+      "url": "https://www.drakes.com/collections/the-autumn-collection-part-two",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "The Autumn Collection: Part One",
+      "url": "https://www.drakes.com/collections/the-autumn-collection-part-one-lookbook",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Linen",
+      "url": "https://www.drakes.com/collections/linen",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Corduroy",
+      "url": "https://www.drakes.com/collections/corduroy",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Black",
+      "url": "https://www.drakes.com/collections/black",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Navy",
+      "url": "https://www.drakes.com/collections/navy-1",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Stripes",
+      "url": "https://www.drakes.com/collections/stripes",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "BEAMS F & Drake's",
+      "url": "https://www.drakes.com/collections/beams-f-drakes",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Mayumi Y. for Drake’s",
+      "url": "https://www.drakes.com/collections/mayumi-y-for-drakes",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Clothing",
+      "url": "https://www.drakes.com/collections/clothing",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Suede Jackets",
+      "url": "https://www.drakes.com/collections/suede-jackets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Coats & Jackets",
+      "url": "https://www.drakes.com/collections/coats-jackets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Chore Jackets",
+      "url": "https://www.drakes.com/collections/chore-jackets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Shirts",
+      "url": "https://www.drakes.com/collections/shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Vests",
+      "url": "https://www.drakes.com/collections/vests",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Fleeces",
+      "url": "https://www.drakes.com/collections/fleeces",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Knitwear",
+      "url": "https://www.drakes.com/collections/knitwear",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Trousers",
+      "url": "https://www.drakes.com/collections/trousers",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Shorts",
+      "url": "https://www.drakes.com/collections/shorts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Denim",
+      "url": "https://www.drakes.com/collections/denim",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Polos & Sweatshirts",
+      "url": "https://www.drakes.com/collections/polos-sweatshirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "T-Shirts",
+      "url": "https://www.drakes.com/collections/t-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "룩북",
+      "title": "Games",
+      "url": "https://www.drakes.com/collections/games",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "발매 일정",
+      "title": "Drake’s by Keiji Kaneko",
+      "date": "2026-12-03 공개 소식",
+      "url": "https://us.drakes.com/"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "NEW ARRIVAL",
+      "url": "https://generique.co.kr/product/list.html?cate_no=25",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "NEW ARRIVAL",
+      "url": "https://generique.co.kr/category/new-arrival/25/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Generique",
+      "type": "인스타그램",
+      "title": "Instagram",
+      "url": "https://www.instagram.com/generique_shop",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "Generique",
+      "type": "인스타그램",
+      "title": "공식 Instagram",
+      "url": "https://www.instagram.com/generique_shop/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    }
+  ]
+}
