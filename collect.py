@@ -1,33 +1,89 @@
 import json,re,datetime,urllib.request,urllib.parse,urllib.robotparser
 from html.parser import HTMLParser
 from pathlib import Path
+ROOT=Path(__file__).parent
 SOURCES=[('OLD JOE','https://oldjoe.jp/'),('PORTER CLASSIC','https://porterclassic.com/'),('BUZZ Rickson’s','https://www.buzzricksons.jp/'),('Drake’s','https://www.drakes.com/'),('Generique','https://generique.co.kr/'),('ANATOMICA','https://anatomica.jp/'),("BRYCELAND'S",'https://www.brycelandsco.com/')]
-class Links(HTMLParser):
- def __init__(self):super().__init__();self.links=[];self.href=None;self.parts=[]
- def handle_starttag(self,tag,attrs):
-  if tag=='a':self.href=dict(attrs).get('href');self.parts=[]
+if (ROOT/'brands.json').exists(): SOURCES=json.loads((ROOT/'brands.json').read_text())
+patterns=[('인스타그램',r'instagram\.com/'),('세일',r'\bsale\b|セール|세일'),('발매 일정',r'coming soon|発売|발매|予約'),('룩북',r'lookbook|catalogue|룩북|コレクション|/collections/'),('신상품·입고',r'new.arrival|new.in|restock|新着|新入荷|再入荷|신상품|재입고|/products?/')]
+class Page(HTMLParser):
+ def __init__(self):super().__init__();self.links=[];self.a=None;self.s=None;self.scripts=[];self.meta={}
+ def handle_starttag(self,t,attrs):
+  d=dict(attrs)
+  if t=='a':self.a=[d.get('href',''),'']
+  if t=='meta':self.meta[d.get('property',d.get('name',''))]=d.get('content','')
+  if t=='script' and d.get('type')=='application/ld+json':self.s=''
  def handle_data(self,s):
-  if self.href:self.parts.append(s)
- def handle_endtag(self,tag):
-  if tag=='a' and self.href:self.links.append((self.href,' '.join(' '.join(self.parts).split())));self.href=None
-patterns=[('인스타그램',r'instagram\.com/'),('세일',r'\bsale\b|セール|세일'),('발매 일정',r'coming soon|collection preview|発売|발매|予約'),('룩북',r'lookbook|collection|catalogue|룩북|コレクション'),('신상품·입고',r'new.arrival|new.in|restock|新着|新入荷|再入荷|신상품|재입고')]
-p=Path(__file__).with_name('feed.json');old=json.loads(p.read_text());items=[];status=[]
+  if self.a is not None:self.a[1]+=s
+  if self.s is not None:self.s+=s
+ def handle_endtag(self,t):
+  if t=='a' and self.a is not None:self.links.append(self.a);self.a=None
+  if t=='script' and self.s is not None:
+   try:self.scripts.append(json.loads(self.s))
+   except ValueError:pass
+   self.s=None
+robots={}
+def fetch(url):
+ u=urllib.parse.urlsplit(url);origin=u.scheme+'://'+u.netloc
+ if origin not in robots:
+  rp=urllib.robotparser.RobotFileParser(origin+'/robots.txt');rp.read();robots[origin]=rp
+ if not robots[origin].can_fetch('GarmentJournal',url):raise ValueError('robots')
+ p=Page()
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'GarmentJournal/2.0'}),timeout=12) as r:p.feed(r.read(2500000).decode('utf-8','replace'))
+ return p
+def nodes(x):
+ if isinstance(x,dict):
+  yield x
+  for v in x.values():yield from nodes(v)
+ elif isinstance(x,list):
+  for v in x:yield from nodes(v)
+def detail(p,url):
+ out={}
+ if p.meta.get('og:image'):out['image']=urllib.parse.urljoin(url,p.meta['og:image'])
+ for n in nodes(p.scripts):
+  if 'Product' not in ([n.get('@type')] if isinstance(n.get('@type'),str) else n.get('@type') or []):continue
+  out['product']=True
+  if n.get('name'):out['title']=str(n['name'])
+  im=n.get('image');im=im[0] if isinstance(im,list) and im else im
+  if isinstance(im,dict):im=im.get('url')
+  if isinstance(im,str):out['image']=urllib.parse.urljoin(url,im)
+  offers=n.get('offers',{});offers=offers[0] if isinstance(offers,list) and offers else offers
+  if isinstance(offers,dict):
+   if offers.get('price') is not None and offers.get('priceCurrency'):out.update(price=str(offers['price']),currency=offers['priceCurrency'])
+   if offers.get('availability'):out['availability']=str(offers['availability']).split('/')[-1]
+  break
+ return out
+p=ROOT/'feed.json';old=json.loads(p.read_text()) if p.exists() else {'items':[]};prior={(x['brand'],x['url']):x for x in old['items']};items=[];status=[];now=datetime.datetime.now(datetime.timezone.utc).isoformat()
 for brand,url in SOURCES:
+ found={};errors=0
  try:
-  rp=urllib.robotparser.RobotFileParser(urllib.parse.urljoin(url,'/robots.txt'));rp.read()
-  if not rp.can_fetch('GarmentJournal',url):raise ValueError('robots 제한')
-  req=urllib.request.Request(url,headers={'User-Agent':'GarmentJournal/1.0'});parser=Links()
-  with urllib.request.urlopen(req,timeout=20) as r:parser.feed(r.read(3000000).decode('utf-8','replace'))
-  found=[];seen=set()
-  for href,title in parser.links:
-   dest=urllib.parse.urljoin(url,href);u=urllib.parse.urlparse(dest)
-   if u.scheme not in ('http','https'):continue
-   for typ,pat in patterns:
-    if re.search(pat,title+' '+dest,re.I):
-     if dest not in seen and (title or typ=='인스타그램'):
-      found.append(dict(brand=brand,type=typ,title=title or '공식 Instagram',url=dest,note='공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인'));seen.add(dest)
-     break
-  items.extend(found[:40]);status.append(f'{brand}: 링크 {len(found[:40])}개')
- except Exception as e:status.append(f'{brand}: 수집 실패 ({type(e).__name__})')
- items.extend(x for x in old['items'] if x['brand']==brand and not any(y['url']==x['url'] and y['title']==x['title'] for y in items))
-p.write_text(json.dumps(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),status=status,items=items),ensure_ascii=False,indent=2))
+  home=fetch(url);queue=[]
+  def scan(page,base):
+   for href,title in page.links:
+    dest=urllib.parse.urljoin(base,href).split('#')[0];u=urllib.parse.urlsplit(dest);title=' '.join(title.split())
+    if u.scheme not in ('http','https') or dest in found:continue
+    for typ,pat in patterns:
+     if re.search(pat,title+' '+dest,re.I) and (title or typ=='인스타그램'):
+      found[dest]=dict(brand=brand,type=typ,title=title or '공식 Instagram',url=dest,note='공식 사이트 링크 · 실제 발매일 미확인');break
+  scan(home,url)
+  for dest,x in list(found.items()):
+   if len(queue)>=3:break
+   if x['type'] in ('신상품·입고','룩북','세일') and urllib.parse.urlsplit(dest).netloc==urllib.parse.urlsplit(url).netloc and '/products/' not in dest:queue.append(dest)
+  for dest in queue:
+   try:scan(fetch(dest),dest)
+   except Exception:errors+=1
+  candidates=sorted(found.values(),key=lambda x:('/products/' not in x['url'],x['type']!='룩북'))[:45]
+  for i,x in enumerate(candidates):
+   prev=prior.get((brand,x['url']),{});x['first_seen']=prev.get('first_seen',old.get('updated',now) if prev else now)
+   if i<12 and x['type']!='인스타그램' and urllib.parse.urlsplit(x['url']).netloc==urllib.parse.urlsplit(url).netloc:
+    try:
+     x.update(detail(fetch(x['url']),x['url']))
+     if x.get('product'):x['note']='상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인'
+     if x.get('currency')==prev.get('currency') and x.get('price') and prev.get('price'):
+      if float(x['price'])<float(prev['price']):x['event']='가격 인하';x['previous_price']=prev['price']
+     if x.get('availability')=='InStock' and prev.get('availability')=='OutOfStock':x['event']='재입고'
+    except Exception:errors+=1
+   items.append(x)
+  status.append(f'{brand}: {len(candidates)}개 / 상세 오류 {errors}')
+ except Exception as e:
+  status.append(f'{brand}: 수집 실패 ({type(e).__name__})');items.extend(dict(x,note='이전 수집 정보 · 현재 미확인') for x in old['items'] if x['brand']==brand)
+p.write_text(json.dumps(dict(updated=now,status=status,items=items),ensure_ascii=False,indent=2))
