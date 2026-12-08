@@ -9,7 +9,8 @@ class Page(HTMLParser):
  def __init__(self):super().__init__();self.links=[];self.a=None;self.s=None;self.scripts=[];self.meta={}
  def handle_starttag(self,t,attrs):
   d=dict(attrs)
-  if t=='a':self.a=[d.get('href',''),'']
+  if t=='a':self.a=[d.get('href',''),d.get('aria-label') or d.get('title') or '']
+  if t=='img' and self.a is not None and not self.a[1]:self.a[1]=d.get('alt','')
   if t=='meta':self.meta[d.get('property',d.get('name',''))]=d.get('content','')
   if t=='script' and d.get('type')=='application/ld+json':self.s=''
  def handle_data(self,s):
@@ -54,36 +55,45 @@ def detail(p,url):
  return out
 p=ROOT/'feed.json';old=json.loads(p.read_text()) if p.exists() else {'items':[]};prior={(x['brand'],x['url']):x for x in old['items']};items=[];status=[];now=datetime.datetime.now(datetime.timezone.utc).isoformat()
 for brand,url in SOURCES:
- found={};errors=0
+ found={};errors=0; allowed={urllib.parse.urlsplit(url).netloc}; seeds=[url]
+ if brand=='OLD JOE':seeds.append('https://korea.oldjoe.jp/')
+ if brand=='ANATOMICA':seeds.append('https://anatomica.jp/');
+ allowed.update(urllib.parse.urlsplit(z).netloc for z in seeds)
  try:
-  home=fetch(url);queue=[]
+  queue=[]
   def scan(page,base):
    for href,title in page.links:
     dest=urllib.parse.urljoin(base,href).split('#')[0];u=urllib.parse.urlsplit(dest);title=' '.join(title.split())
     if u.scheme not in ('http','https') or dest in found:continue
+    if u.netloc not in allowed and not (u.hostname or '').endswith('.instagram.com') and u.hostname!='instagram.com':continue
+    if not title and re.search(r'/products?/[^/]+',u.path):title=urllib.parse.unquote(u.path.rstrip('/').split('/')[-1]).replace('-',' ')
     for typ,pat in patterns:
      if re.search(pat,title+' '+dest,re.I) and (title or typ=='인스타그램'):
       found[dest]=dict(brand=brand,type=typ,title=title or '공식 Instagram',url=dest,note='공식 사이트 링크 · 실제 발매일 미확인');break
-  scan(home,url)
+  for seed in dict.fromkeys(seeds):
+   try:scan(fetch(seed),seed)
+   except Exception:errors+=1
   for dest,x in list(found.items()):
-   if len(queue)>=3:break
-   if x['type'] in ('신상품·입고','룩북','세일') and urllib.parse.urlsplit(dest).netloc==urllib.parse.urlsplit(url).netloc and '/products/' not in dest:queue.append(dest)
+   if len(queue)>=6:break
+   if x['type'] in ('신상품·입고','룩북','세일') and urllib.parse.urlsplit(dest).netloc in allowed and '/products/' not in dest:queue.append(dest)
   for dest in queue:
    try:scan(fetch(dest),dest)
    except Exception:errors+=1
   candidates=sorted(found.values(),key=lambda x:('/products/' not in x['url'],x['type']!='룩북'))[:45]
   for i,x in enumerate(candidates):
    prev=prior.get((brand,x['url']),{});x['first_seen']=prev.get('first_seen',old.get('updated',now) if prev else now)
-   if i<12 and x['type']!='인스타그램' and urllib.parse.urlsplit(x['url']).netloc==urllib.parse.urlsplit(url).netloc:
+   if i<30 and x['type']!='인스타그램' and urllib.parse.urlsplit(x['url']).netloc in allowed:
     try:
      x.update(detail(fetch(x['url']),x['url']))
-     if x.get('product'):x['note']='상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인'
+     if x.get('product'):x['type']='신상품·입고';x['note']='상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인'
      if x.get('currency')==prev.get('currency') and x.get('price') and prev.get('price'):
       if float(x['price'])<float(prev['price']):x['event']='가격 인하';x['previous_price']=prev['price']
      if x.get('availability')=='InStock' and prev.get('availability')=='OutOfStock':x['event']='재입고'
     except Exception:errors+=1
    items.append(x)
-  status.append(f'{brand}: {len(candidates)}개 / 상세 오류 {errors}')
+  if not candidates:
+   items.extend(dict(x,note='이전 수집 정보 · 현재 미확인') for x in old['items'] if x['brand']==brand)
+  status.append(f'{brand}: {len(candidates)}개 / 상품 확인 {sum(bool(x.get("product")) for x in candidates)}개 / 수집 오류 {errors}')
  except Exception as e:
   status.append(f'{brand}: 수집 실패 ({type(e).__name__})');items.extend(dict(x,note='이전 수집 정보 · 현재 미확인') for x in old['items'] if x['brand']==brand)
 p.write_text(json.dumps(dict(updated=now,status=status,items=items),ensure_ascii=False,indent=2))
