@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-08T03:54:59.099902+00:00",
+  "updated": "2026-12-08T04:03:45.802294+00:00",
   "status": [
     "OLD JOE: 링크 2개",
     "PORTER CLASSIC: 링크 40개",
-    "THE REAL McCOY’S: 수집 실패 (URLError)",
     "BUZZ Rickson’s: 링크 16개",
     "Drake’s: 링크 40개",
-    "Generique: 링크 4개"
+    "Generique: 링크 4개",
+    "ANATOMICA: 링크 0개",
+    "BRYCELAND'S: 링크 40개"
   ],
   "items": [
     {
@@ -316,13 +317,6 @@
       "title": "2026 AUTUMN & WINTER",
       "url": "https://porterclassic.com/",
       "note": "공식 시즌 컬렉션"
-    },
-    {
-      "brand": "THE REAL McCOY’S",
-      "type": "신상품·입고",
-      "title": "10 OZ. LOOPWHEEL SWEAT PANTS",
-      "note": "공식 신상품 목록 · ¥29,700",
-      "url": "https://therealmccoys.jp/"
     },
     {
       "brand": "BUZZ Rickson’s",
@@ -749,6 +743,286 @@
       "type": "인스타그램",
       "title": "공식 Instagram",
       "url": "https://www.instagram.com/generique_shop/",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Return to shop",
+      "url": "https://www.brycelandsco.com/collections/all",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "New Arrivals",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "The Cowboy",
+      "url": "https://www.brycelandsco.com/collections/the-cowboy",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Bryce-Alls",
+      "url": "https://www.brycelandsco.com/collections/bryce-alls",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "The Baseball",
+      "url": "https://www.brycelandsco.com/collections/the-baseball",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "The Black Bean",
+      "url": "https://www.brycelandsco.com/collections/the-black-bean",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Bryce-Down",
+      "url": "https://www.brycelandsco.com/collections/bryce-down",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "The Black HK",
+      "url": "https://www.brycelandsco.com/collections/the-black-hk",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "The Emmeline",
+      "url": "https://www.brycelandsco.com/collections/emmeline",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Hollywood Tailors Label",
+      "url": "https://www.brycelandsco.com/collections/hollywood-tailors-label",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Tailors Label",
+      "url": "https://www.brycelandsco.com/collections/tailors-label",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Clothing",
+      "url": "https://www.brycelandsco.com/collections/shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Sports Shirts",
+      "url": "https://www.brycelandsco.com/collections/rayon-sports-shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Towel Shirts",
+      "url": "https://www.brycelandsco.com/collections/towel-shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Cabana Shirts",
+      "url": "https://www.brycelandsco.com/collections/cabana-shirts-1",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Bowling Shirts",
+      "url": "https://www.brycelandsco.com/collections/bowling-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Polo Shirts",
+      "url": "https://www.brycelandsco.com/collections/polo-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Sawtooth Westerners",
+      "url": "https://www.brycelandsco.com/collections/sawtooth-westerner-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Frogged-button Shirts",
+      "url": "https://www.brycelandsco.com/collections/frog-button-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Button-Down Shirts",
+      "url": "https://www.brycelandsco.com/collections/button-down-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Work Shirts",
+      "url": "https://www.brycelandsco.com/collections/work-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Officer Shirts",
+      "url": "https://www.brycelandsco.com/collections/officer-shirt",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Tab Collar Shirts",
+      "url": "https://www.brycelandsco.com/collections/tab-collar-shirts",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Jeans",
+      "url": "https://www.brycelandsco.com/collections/jeans",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Trousers & Shorts",
+      "url": "https://www.brycelandsco.com/collections/trousers",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Tees & Sweats",
+      "url": "https://www.brycelandsco.com/collections/tees-and-sweats",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Knitwear",
+      "url": "https://www.brycelandsco.com/collections/knitwear",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Coats & Jackets",
+      "url": "https://www.brycelandsco.com/collections/coats-jackets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Denim & Chore Coats",
+      "url": "https://www.brycelandsco.com/collections/denim-chore-coats",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Anoraks",
+      "url": "https://www.brycelandsco.com/collections/foul-weather-anorak",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Sports Coats",
+      "url": "https://www.brycelandsco.com/collections/sports-coats",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Leather Jackets",
+      "url": "https://www.brycelandsco.com/collections/leather-jackets",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Hunting Jackets & Overcoats",
+      "url": "https://www.brycelandsco.com/collections/overcoat",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Loungewear",
+      "url": "https://www.brycelandsco.com/collections/undershirt-underwear",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Footwear",
+      "url": "https://www.brycelandsco.com/collections/footwear",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Shoes",
+      "url": "https://www.brycelandsco.com/collections/shoes",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Socks",
+      "url": "https://www.brycelandsco.com/collections/socks",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Shoe Accessories",
+      "url": "https://www.brycelandsco.com/collections/shoe-accessories",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Accessories",
+      "url": "https://www.brycelandsco.com/collections/ties",
+      "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "룩북",
+      "title": "Bags",
+      "url": "https://www.brycelandsco.com/collections/large-small-handbags",
       "note": "공식 사이트에서 발견한 메뉴 또는 소식 링크 · 게시일/재고 미확인"
     }
   ]
