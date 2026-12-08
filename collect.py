@@ -1,7 +1,7 @@
 import json,re,datetime,urllib.request,urllib.parse,urllib.robotparser
 from html.parser import HTMLParser
 from pathlib import Path
-SOURCES=[('OLD JOE','https://oldjoe.jp/'),('PORTER CLASSIC','https://porterclassic.com/'),('THE REAL McCOY’S','https://therealmccoys.jp/'),('BUZZ Rickson’s','https://www.buzzricksons.jp/'),('Drake’s','https://www.drakes.com/'),('Generique','https://generique.co.kr/')]
+SOURCES=[('OLD JOE','https://oldjoe.jp/'),('PORTER CLASSIC','https://porterclassic.com/'),('BUZZ Rickson’s','https://www.buzzricksons.jp/'),('Drake’s','https://www.drakes.com/'),('Generique','https://generique.co.kr/'),('ANATOMICA','https://anatomica.jp/'),("BRYCELAND'S",'https://www.brycelandsco.com/')]
 class Links(HTMLParser):
  def __init__(self):super().__init__();self.links=[];self.href=None;self.parts=[]
  def handle_starttag(self,tag,attrs):
