@@ -1,135 +1,608 @@
 {
-  "updated": "2026-12-08T04:49:15.428313+00:00",
+  "updated": "2026-12-08T04:55:15.119374+00:00",
   "status": [
-    "OLD JOE: 1개 / 상세 오류 0",
-    "PORTER CLASSIC: 45개 / 상세 오류 0",
-    "BUZZ Rickson’s: 15개 / 상세 오류 0",
-    "Drake’s: 45개 / 상세 오류 0",
-    "Generique: 45개 / 상세 오류 0",
-    "ANATOMICA: 0개 / 상세 오류 0",
-    "BRYCELAND'S: 45개 / 상세 오류 0"
+    "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
+    "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
+    "BUZZ Rickson’s: 12개 / 상품 확인 0개 / 수집 오류 0",
+    "Drake’s: 45개 / 상품 확인 30개 / 수집 오류 0",
+    "Generique: 45개 / 상품 확인 8개 / 수집 오류 2",
+    "ANATOMICA: 0개 / 상품 확인 0개 / 수집 오류 0",
+    "BRYCELAND'S: 45개 / 상품 확인 30개 / 수집 오류 0"
   ],
   "items": [
     {
       "brand": "OLD JOE",
-      "type": "인스타그램",
-      "title": "INSTAGRAM",
-      "url": "https://www.instagram.com/oldjoebrand/",
+      "type": "룩북",
+      "title": "252OJ-JK01DOUBLE-BREASTED SWING JACKET レギュラー価格 ₩1,601,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk01-double-breasted-swing-jacket",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:10:57.907236+00:00"
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/1_8611067a-b4c8-4e4c-ad0c-187b1c3af4a0_1200x1200.jpg?v=1759132131"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-VT01SLIT-SIDE GENTS VEST レギュラー価格 ₩552,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-vt01-slit-side-gents-vest",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/4_72adee52-0f5c-438e-a3ae-19c582087b6b_1200x1200.jpg?v=1759132129"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT01DOUBLE-PLEATED DRAPE TROUSER レギュラー価格 ₩1,091,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt01-double-pleated-drape-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/10_e5e50bfa-5eee-4e42-89c4-e72f3c1cb59f_1200x1200.jpg?v=1759132124"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK02PLEATED-POCKET RICKY JACKET レギュラー価格 ₩1,242,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk02-pleated-pocket-ricky-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/6_78f254c1-b9a8-4d38-919a-68e333ac1745_1200x1200.jpg?v=1759132122"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK03ORIENTAL HOUSE GAWN レギュラー価格 ₩1,242,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk03-oriental-house-gawn",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/8_52558c74-93c0-4763-9263-1dfe4f2d3dbe_1200x1200.jpg?v=1759132118"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK04ROUND-COLLAR MOTORING JACKET レギュラー価格 ₩1,353,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk04-round-collar-motoring-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/16_986504f8-faa3-4ae8-a98e-dc9fb0761ae9_1200x1200.jpg?v=1759132049"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK05SLIT-BACK GENTS COAT レギュラー価格 ₩1,863,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk05-slit-back-gents-coat",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/19_540c6b96-0bd4-4063-b1cb-61432bb8ef7b_1200x1200.jpg?v=1759132062"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK06BUTTON-FRONT CAMPBELL JACKET レギュラー価格 ₩1,753,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk06-button-front-campbell-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/27_ca2bb1f6-92bd-4eaa-9211-bb0f81243696_1200x1200.jpg?v=1759131752"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK07FIELD-STREAM JACKET レギュラー価格 ₩1,339,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk07-field-stream-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/22_b92822f8-3485-49fd-b651-1e9970c2d284_1200x1200.jpg?v=1759131742"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK08DOUBLE-BREASTED WARD COAT レギュラー価格 ₩1,974,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk08-double-breasted-ward-coat",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/33_1200x1200.jpg?v=1759131736"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK09ZIP-FRONT MONARCH JACKET レギュラー価格 ₩1,118,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk09-zip-front-monarch-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/28_54224cd7-6e8b-4153-a066-01382ebd445a_1200x1200.jpg?v=1759131845"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK10PRINTED CORDS GRIZZLY JACKET レギュラー価格 ₩1,380,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk10-printed-cords-grizzly-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/38_9bb8fdbc-a026-4867-8362-2a61a31dd968_1200x1200.jpg?v=1759131502"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK11PRINTED CORDS JEAN JACKET レギュラー価格 ₩966,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk11-printed-cords-jean-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/39_47db32f4-171f-4d04-afdf-ba1810211aaf_1200x1200.jpg?v=1759131504"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT02PRINTED CORDS SPRIT POCKET TROUSER レギュラー価格 ₩677,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt02-printed-cords-sprit-pocket-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/146_dde1965e-0fe3-4591-8fb9-729e8273dd17_1200x1200.jpg?v=1759131469"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK12STUNNING VELVET SOUVENIR JACKET(Niwatori to Hiyoko) レギュラー価格 ₩1,725,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk12-stunning-velvet-souvenir-jacketniwatori-to-hiyoko",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/58_a2040c2a-3644-4c58-8e8f-d13d5ba99882_1200x1200.jpg?v=1759130774"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT03STUNNING VELVET LIBERTY TROUSER レギュラー価格 ₩690,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt03-stunning-velvet-liberty-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/156_2fe22a1c-6e14-4082-bd1d-16b5b854658d_1200x1200.jpg?v=1759130339"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK13HIGH-COUNT SILK MITTEN PUFF JACKET レギュラー価格 ₩1,518,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk13-high-count-silk-mitten-puff-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/62_1200x1200.jpg?v=1759130019"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-VT02HIGH-COUNT SILK PUFF VEST レギュラー価格 ₩1,104,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-vt02-high-count-silk-puff-vest",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/64_1200x1200.jpg?v=1759130011"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK14PATINA WAXED-CLOTH HUSKY JACKET レギュラー価格 ₩1,877,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk14-patina-waxed-cloth-husky-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/68_3daac289-5e09-4254-ab6c-1aa43a1f74dd_1200x1200.jpg?v=1759130004"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK16CROPPED ENGINEERING JACKET レギュラー価格 ₩856,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk16-cropped-engineering-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/72_883d5e23-f37f-406b-be92-da5789a8fecf_1200x1200.jpg?v=1759130000"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT05FLAT-BACK JEAN TROUSER\"946\" レギュラー価格 ₩649,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt05-flat-back-jean-trouser946",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/149_0b7dc884-7cf3-43a3-b97a-464cabccab76_1200x1200.jpg?v=1759129985"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK15NOTCHED-RAPEL GEORGES JACKET レギュラー価格 ₩1,049,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk15-notched-rapel-georges-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/74_1200x1200.jpg?v=1759129970"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT13PADED BACK ROVER TROUSER レギュラー価格 ₩677,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt13-paded-back-rover-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/153_1200x1200.jpg?v=1759129744"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH05TOP-NOTCH UNIFORM SHIRT レギュラー価格 ₩552,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh05-top-notch-uniform-shirt",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/78_f3d26ac0-b1ef-435e-a01f-02ac7533946b_1200x1200.jpg?v=1759129731"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH06QUILTED GAME-KEEPER SHIRT レギュラー価格 ₩856,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh06-quilted-game-keeper-shirt",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/82_1200x1200.jpg?v=1759129721"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH07ORIGINAL PRINTED OPEN COLLAR SHIRT (Animal Drawing) Long-sleeve レギュラー価格 ₩704,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh07-original-printed-open-collar-shirt-animal-drawing-long-sleeve",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/85_80f4f5fc-374f-424d-a936-9dec1b8b1df2_1200x1200.jpg?v=1759129713"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT06ORIGINAL PRINTED EASY TROUSER (Animal Drawing) レギュラー価格 ₩635,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt06-original-printed-easy-trouser-animal-drawing",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/159_1ed73fe3-9a50-4e43-bd16-1187a93da6d4_1200x1200.jpg?v=1759129698"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH01BAND COLLAR LONG TAIL SHIRT レギュラー価格 ₩539,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh01-band-collar-long-tail-shirt",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/92_7c6bce9f-16ff-46ac-8558-c93d45308804_1200x1200.jpg?v=1759129472"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH02SWALLOW COLLAR NASSOU SHIRT レギュラー価格 ₩552,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh02-swallow-collar-nassou-shirt",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/96_1200x1200.jpg?v=1759129471"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH03SWALLOW COLLAR SPORTS SHIRT レギュラー価格 ₩497,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh03-swallow-collar-sports-shirt",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "http://korea.oldjoe.jp/cdn/shop/files/98_1200x1200.jpg?v=1759129445"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-SH04CAMP COLLAR MARINE SHIRT Long-sleeve レギュラー価格 ₩566,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-sh04-camp-collar-marine-shirt-long-sleeve",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT07FRONT TUCK ARMY TROUSER レギュラー価格 ₩483,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt07-front-tuck-army-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT08DOUBLE-PLEATED SMARTY TROUSER レギュラー価格 ₩525,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt08-double-pleated-smarty-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT09PLEATED LIBERTY TROUSER レギュラー価格 ₩608,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt09-pleated-liberty-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT10LACED BACK SAILOR TROUSER レギュラー価格 ₩677,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt10-laced-back-sailor-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT11HIDDEN LOOP BUDDY TROUSER レギュラー価格 ₩635,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt11-hidden-loop-buddy-trouser",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-PT12GENTS-ALLS レギュラー価格 ₩1,118,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-pt12-gents-alls",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK17PATINA DEERSKIN ALBERT JACKET レギュラー価格 ₩3,588,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk17-patina-deerskin-albert-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK18PATINA HORSE-HIDE JEAN JACKET レギュラー価格 ₩3,174,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk18-patina-horse-hide-jean-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK19PATINA HORSE-HIDE HENDRICK JACKET レギュラー価格 ₩3,588,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk19-patina-horse-hide-hendrick-jacket",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK20PATINA HORSE-HIDE VEHICLE COAT レギュラー価格 ₩3,450,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk20-patina-horse-hide-vehicle-coat",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-VT03PATINA DEERSKIN BLACKS VEST レギュラー価格 ₩3,174,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-vt03-patina-deerskin-blacks-vest",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK21STUNNING LEATHER ALBERT JACKET（ITALIAN CALF) レギュラー価格 ₩4,830,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk21-stunning-leather-albert-jacket-italian-calf",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK22STUNNING LEATHER JEAN JACKET (ITALIAN CALF) レギュラー価格 ₩4,692,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk22-stunning-leather-jean-jacket-italian-calf",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "OLD JOE",
+      "type": "룩북",
+      "title": "252OJ-JK23STUNNING LEATHER HENDRICK JACKET (ITALIAN CALF) レギュラー価格 ₩4,830,000",
+      "url": "https://korea.oldjoe.jp/collections/fw25/products/252oj-jk23-stunning-leather-hendrick-jacket-italian-calf",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "SUPER NYLON FLIGHT JACKET - BLACK / 1",
-      "url": "https://porterclassic.com/products/super-nylon-flight-jacket",
+      "title": "CRASH COLLECTION CASHMERE STRIPE ZIP UP JACKET (BABY CASH) - NAVY / 2",
+      "url": "https://porterclassic.com/products/crash-collection-cashmere-stripe-zip-up-jacket-baby-cash",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/1_cc815ea4-9684-43ea-8dd4-1e08cb23ebda.png?v=1795515816&width=1920",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/CRASHSTNAV.png?v=1792925366&width=1920",
       "product": true,
-      "price": "121000",
-      "currency": "JPY",
-      "availability": "InStock"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "NEW MOLESKIN DUKE ELLINGTON PANTS - BLACK / S",
-      "url": "https://porterclassic.com/products/new-moleskin-duke-ellington-pants",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/MOL_DUKE_PT.png?v=1791860437&width=1920",
-      "product": true,
-      "price": "93500",
+      "price": "561000",
       "currency": "JPY",
       "availability": "OutOfStock"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "FLANNEL GINGHAM STOLE - CHARCOAL GRAY",
-      "url": "https://porterclassic.com/products/flannel-gingham-stole",
+      "title": "CASHMERE SWING COAT (BABY CASH) - BLACK / 1",
+      "url": "https://porterclassic.com/products/cashmere-swing-coat-baby-cash",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/6708AFB8-0FAD-44E3-9D95-D5866A7449AB.png?v=1760437106&width=1920",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/SWINGCOATBLK.png?v=1793518139&width=1920",
       "product": true,
-      "price": "23100",
-      "currency": "JPY",
-      "availability": "OutOfStock"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "CASHMERE GAUZE BERET - BLACK / M",
-      "url": "https://porterclassic.com/products/cashmere-gauze-beret",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/BERET_BK.png?v=1790490918&width=1920",
-      "product": true,
-      "price": "36300",
+      "price": "550000",
       "currency": "JPY",
       "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "SUPER NYLON RIDERS JACKET - BLUE / 1",
-      "url": "https://porterclassic.com/products/super-nylon-riders-jacket",
+      "title": "CASHMERE MOTORCYCLE JACKET (BABY CASH) - BLACK / 2",
+      "url": "https://porterclassic.com/products/cashmere-motorcycle-jacket-baby-cash",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/5_50e66103-a003-4ea0-ae73-6aaea5a5cfbc.png?v=1795515682&width=1920",
+      "image": "https://porterclassic.com/cdn/shop/files/MOTORCYCLEJKTOLV.png?v=1793520302&width=1920",
       "product": true,
-      "price": "121000",
-      "currency": "JPY",
-      "availability": "OutOfStock"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BLACK GABARDINE TAILORED PANTSⅡ (FUCK DRESS CODE) (LIMITED) - BLACK / S",
-      "url": "https://porterclassic.com/products/black-gabardine-tailored-pants%E2%85%B1-fuck-dress-code-limited",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/TAILOREDPTII_FUCK_1.png?v=1793858289&width=1920",
-      "product": true,
-      "price": "170500",
+      "price": "451000",
       "currency": "JPY",
       "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "GINZA FILM MAKERS KNIT TURTLENECK - RED / XS",
-      "url": "https://porterclassic.com/products/ginza-film-makers-knit-turtleneck",
+      "title": "CASHMERE BEBOP JACKET W / PLATINUM CHARM (BABY CASH) - BLACK / 1",
+      "url": "https://porterclassic.com/products/cashmere-bebop-jacket-w-platinum-charm-baby-cash",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/RD.png?v=1789279217&width=1920",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/6ABB846D-CD09-46D6-8D72-7A1CA224EFCD.png?v=1760437105&width=1920",
       "product": true,
-      "price": "33000",
-      "currency": "JPY",
-      "availability": "OutOfStock"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "WEATHER FLIGHT JACKET - BLACK / 1",
-      "url": "https://porterclassic.com/products/weather-flight-jacket",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/FLIGHT_JKT_BK.png?v=1789458955&width=1920",
-      "product": true,
-      "price": "92400",
+      "price": "352000",
       "currency": "JPY",
       "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "DISNEY / PC SCARF COLLECTION SILK SCARF / THE ARISTOCATS - BLACK / F",
-      "url": "https://porterclassic.com/products/disney-pc-scarf-collection-silk-scarf-the-aristocats",
+      "title": "BLACK GABARDINE TAILORED DOUBLE JACKET (FUCK DRESS CODE) (LIMITED) - BLACK / M",
+      "url": "https://porterclassic.com/products/black-gabardine-tailored-double-jacket-fuck-dress-code-limited",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/FBB554AD-03FA-4EB0-BAB9-C6B378B4C048.png?v=1785473202&width=1920",
+      "image": "https://porterclassic.com/cdn/shop/files/DOUBLE_FUCK.png?v=1793858050&width=1920",
+      "product": true,
+      "price": "236500",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "SLEEPERS SHIRT (ALUMO FABRIC 120/2) GOLD PEACE CUSTOM (PC GINZA EXCLUSIVE) - BLACK / 2",
+      "url": "https://porterclassic.com/products/sleepers-shirt-alumo-fabric-120-2-gold-peace-custom-pc-ginza-exclusive",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/GOLD_PEACE_BLK.png?v=1793950021&width=1920",
+      "product": true,
+      "price": "128700",
+      "currency": "JPY",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "PAINTED SASHIKO ONCE UPON A TIME GINZA ZIP UP JACKET - BLACK / 1",
+      "url": "https://porterclassic.com/products/painted-sashiko-once-upon-a-time-ginza-zip-up-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/ZIPUPJKT1.png?v=1793864871&width=1920",
+      "product": true,
+      "price": "220000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "PAINTED SASHIKO BLUE CATS ZIP UP JACKET - BLUE / 1",
+      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-zip-up-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/ZIPUPJKT1_85a1f111-166d-408d-a137-9f54fe487c8d.png?v=1793865068&width=1920",
+      "product": true,
+      "price": "209000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "TWEED STRIPE CLASSIC PANTS - CHARCOAL GRAY / S",
+      "url": "https://porterclassic.com/products/tweed-stripe-classic-pants",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/CLASSC_PNT.png?v=1792571291&width=1920",
+      "product": true,
+      "price": "99000",
+      "currency": "JPY",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP GAUZE SHIRT (PC SEWING CLUB) - YELLOW / S",
+      "url": "https://porterclassic.com/products/roll-up-gauze-shirt-pc-sewing-club",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/SEWING_CLUB_YLW.png?v=1792571258&width=1920",
+      "product": true,
+      "price": "71500",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP GAUZE SHIRT (THE KISS OF OHARIKO MAFIA) - RED / S",
+      "url": "https://porterclassic.com/products/roll-up-gauze-shirt-the-kiss-of-ohariko-mafia",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/OHARIKO_MAFIA_RED.png?v=1792571258&width=1920",
+      "product": true,
+      "price": "71500",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP TRAVELER'S GAUZE SHIRT (ANTARCTICA) - MULTI / S",
+      "url": "https://porterclassic.com/products/roll-up-travelers-gauze-shirt-antarctica",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/NEW_YORK_MULTI.png?v=1792571258&width=1920",
+      "product": true,
+      "price": "77000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP TRAVELER'S GAUZE SHIRT (NEW YORK) - NAVY / S",
+      "url": "https://porterclassic.com/products/roll-up-travelers-gauze-shirt-new-york",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/NEW_YORK_NAVY.png?v=1792571258&width=1920",
+      "product": true,
+      "price": "77000",
+      "currency": "JPY",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP SHIRT GAUGUIN (TAHITIAN WOMEN) - NAVY / S",
+      "url": "https://porterclassic.com/products/roll-up-shirt-gauguin-tahitian-women",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/TAHITIAN_WOMEN_NV.png?v=1792571258&width=1920",
+      "product": true,
+      "price": "77000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP SHIRT GAUGUIN (TAHITIAN DREAM) - MULTI / S",
+      "url": "https://porterclassic.com/products/roll-up-shirt-gauguin-tahitian-dream",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/TAHITIAN_DREAM_MULTI.png?v=1792571258&width=1920",
+      "product": true,
+      "price": "77000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "ROLL UP ORGANIC CORDUROY SHIRT -2025AW- - WHITE / XXL",
+      "url": "https://porterclassic.com/products/roll-up-organic-corduroy-shirt",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/CE045636-F9CE-4649-A9C2-6FBE4533EAA7.png?v=1760505337&width=1920",
       "product": true,
       "price": "39600",
       "currency": "JPY",
@@ -138,28 +611,145 @@
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "LEATHER SUEDE HORSE RIDING JACKET W / SILVER BUTTONS (ENTREFINO) - BLACK / 1",
-      "url": "https://porterclassic.com/products/leather-suede-horse-riding-jacket-w-silver-buttons-entrefino",
+      "title": "ROLL UP ORGANIC CORDUROY SHIRT (14WALE) - WHITE / S",
+      "url": "https://porterclassic.com/products/roll-up-organic-corduroy-shirt-14wale",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/HORSE_RIDING_BK.png?v=1788941028&width=1920",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/14WALEWHITE.png?v=1792041652&width=1920",
       "product": true,
-      "price": "517000",
+      "price": "46200",
       "currency": "JPY",
       "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "SUNGLASSES GOLDEN GATE COLLECTION - BLACK / F",
-      "url": "https://porterclassic.com/products/sunglasses-golden-gate-collection",
+      "title": "PIN STRIPE COACH JACKET - BLACK / 1",
+      "url": "https://porterclassic.com/products/pin-stripe-coach-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/GOLDEN_BLA.png?v=1785225039&width=1920",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/COACHJKBK.png?v=1786179788&width=1920",
       "product": true,
-      "price": "57200",
+      "price": "121000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "PIN STRIPE CHINESE DOWN JACKET - BLACK / 1",
+      "url": "https://porterclassic.com/products/pin-stripe-chinese-down-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/173041A2-8763-4C2A-9C3F-1901FB97B8A3.png?v=1761816395&width=1920",
+      "product": true,
+      "price": "187000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "NEW MOLESKIN ZIP UP JACKET - BLACK / S",
+      "url": "https://porterclassic.com/products/new-moleskin-zip-up-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/MMOL_ZIP_UP_JKT.png?v=1791860437&width=1920",
+      "product": true,
+      "price": "104500",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "NEW MOLESKIN ZIP UP VEST - BLACK / 1",
+      "url": "https://porterclassic.com/products/new-moleskin-zip-up-vest",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/MOL_ZIP_VEST.png?v=1791860438&width=1920",
+      "product": true,
+      "price": "71500",
       "currency": "JPY",
       "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "LIGHT MOLESKIN CORBUSIER JACKET (PC EXCLUSIVE) - BLACK / 1",
+      "url": "https://porterclassic.com/products/light-moleskin-corbusier-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/1_29bb982d-f891-4c20-ad40-0d4d649b7209.png?v=1791425190&width=1920",
+      "product": true,
+      "price": "110000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "LIGHT MOLESKIN BEBOP PANTS - BLACK / S",
+      "url": "https://porterclassic.com/products/light-moleskin-bebop-pants",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/BEBOPBK.png?v=1786178963&width=1920",
+      "product": true,
+      "price": "62150",
+      "currency": "JPY",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "CRASH COLLECTION LEATHER SUEDE MOTORCYCLE JACKET Ⅱ (ENTREFINO) - NAVY / 2",
+      "url": "https://porterclassic.com/products/crash-collection-leather-suede-motorcycle-jacket-%E2%85%B1-entrefino-1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/MOTORCYCLE_JKT_II_NV.png?v=1788941118&width=1920",
+      "product": true,
+      "price": "1210000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "CRASH COLLECTION LEATHER SUEDE MOTORCYCLE JACKET Ⅲ (ENTREFINO) - BLACK / 2",
+      "url": "https://porterclassic.com/products/crash-collection-leather-suede-motorcycle-jacket-%E2%85%B2-entrefino",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/MOTORCYCLE_JKT_III_BK.png?v=1788941117&width=1920",
+      "product": true,
+      "price": "1375000",
+      "currency": "JPY",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "LEATHER SUEDE PULLOVER JACKET W / LAPIS & SILVER (ENTREFINO) - NAVY / 1",
+      "url": "https://porterclassic.com/products/leather-suede-pullover-jacket-w-lapis-silver-entrefino",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/PULLOVERJKTNV.png?v=1792043410&width=1920",
+      "product": true,
+      "price": "715000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "LEATHER SUEDE DUKE JACKET (ENTREFINO) - BLACK / 1",
+      "url": "https://porterclassic.com/products/leather-suede-duke-jacket-entrefino",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/DUKE_JKT_BK.png?v=1788941117&width=1920",
+      "product": true,
+      "price": "440000",
+      "currency": "JPY",
+      "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -177,282 +767,148 @@
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "克かるた",
-      "url": "https://porterclassic.com/products/%E5%85%8B%E3%81%8B%E3%82%8B%E3%81%9F",
+      "title": "PC RIDERS JACKET W / LOVE & PEACE GOLD (PC GINZA EXCLUSIVE) - BLACK / M",
+      "url": "https://porterclassic.com/products/pc-riders-jacket-w-love-peace-gold-2026",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/RIDERS_BK_GOLD.png?v=1788941118&width=1920",
+      "product": true,
+      "price": "3960000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "PC RIDERS JACKET W / LOVE & PEACE SILVER - BLACK / S",
+      "url": "https://porterclassic.com/products/pc-riders-jacket-w-love-peace-silver-1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/RIDERS_BK_SLV.png?v=1788940948&width=1920",
+      "product": true,
+      "price": "495000",
+      "currency": "JPY",
+      "availability": "InStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "leather zip up jacket w love peace silver entrefino 2026",
+      "url": "https://porterclassic.com/products/leather-zip-up-jacket-w-love-peace-silver-entrefino-2026",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "leather suede horse riding jacket w silver buttons entrefino",
+      "url": "https://porterclassic.com/products/leather-suede-horse-riding-jacket-w-silver-buttons-entrefino",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "LEATHER POSTMAN SHOES",
-      "url": "https://porterclassic.com/products/leather-postman-shoes",
+      "title": "leather drug store jacket w silver buttons 1",
+      "url": "https://porterclassic.com/products/leather-drug-store-jacket-w-silver-buttons-1",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "leather drug store jacket w silver buttons",
+      "url": "https://porterclassic.com/products/leather-drug-store-jacket-w-silver-buttons",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "leather coach jacket w love peace silver entrefino",
+      "url": "https://porterclassic.com/products/leather-coach-jacket-w-love-peace-silver-entrefino",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "corduroy french jacket hybrid watch chain item",
+      "url": "https://porterclassic.com/products/corduroy-french-jacket-hybrid-watch-chain-item",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "light moleskin gene kelly pants",
+      "url": "https://porterclassic.com/products/light-moleskin-gene-kelly-pants",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "baby alpaca cashmere double face zip up parka w silver zipper",
+      "url": "https://porterclassic.com/products/baby-alpaca-cashmere-double-face-zip-up-parka-w-silver-zipper",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "cashmere knit long polo shirt baby cash",
+      "url": "https://porterclassic.com/products/cashmere-knit-long-polo-shirt-baby-cash",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "tweed knit casquette 2026aw 1",
+      "url": "https://porterclassic.com/products/tweed-knit-casquette-2026aw-1",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "weather flight jacket",
+      "url": "https://porterclassic.com/products/weather-flight-jacket",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "\"PC EXCLUSIVE\" SUPER NYLON FLIGHT JACKET -OLIVE-",
-      "url": "https://porterclassic.com/products/pc-excleusive-super-nylon-flight-jacket-olive",
+      "title": "french hickory french jacket watch chain item",
+      "url": "https://porterclassic.com/products/french-hickory-french-jacket-watch-chain-item",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "SUPER NYLON MOTORCYCLE JACKET",
-      "url": "https://porterclassic.com/products/super-nylon-motorcycle-jacket",
+      "title": "classic felt hat",
+      "url": "https://porterclassic.com/products/classic-felt-hat",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "“PC EXCLUSIVE” TWEED STRIPE SWING LONG COAT",
-      "url": "https://porterclassic.com/products/tweed-stripe-swing-long-coat",
+      "title": "gene kelly chinos 2026aw",
+      "url": "https://porterclassic.com/products/gene-kelly-chinos-2026aw",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "CINCINNATI MILITARY COAT",
-      "url": "https://porterclassic.com/products/cincinnati-military-coat",
+      "title": "disney pc aloha collection aloha long shirt the aristocats",
+      "url": "https://porterclassic.com/products/disney-pc-aloha-collection-aloha-long-shirt-the-aristocats",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BREAKFAST DENIM PANTS",
-      "url": "https://porterclassic.com/products/breakfast-denim-pants",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BREAKFAST DENIM ZIP UP JACKET",
-      "url": "https://porterclassic.com/products/breakfast-denim-zip-up-jacket-1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BREAKFAST DENIM CHINESE JACKET",
-      "url": "https://porterclassic.com/products/breakfast-denim-chinese-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BREAKFAST DENIM STAND COLLAR JACKET",
-      "url": "https://porterclassic.com/products/breakfast-denim-stand-collar-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "FLANNEL GINGHAM STOLE",
-      "url": "https://porterclassic.com/products/flannel-gingham-stole-1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BLACK GABARDINE TIE Ⅱ (FUCK DRESS CODE) (LIMITED)",
-      "url": "https://porterclassic.com/products/black-gabardine-tie-%E2%85%B1-fuck-dress-code-limited",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BLACK GABARDINE TAILORED DOUBLE JACKET (FUCK DRESS CODE) (LIMITED)",
-      "url": "https://porterclassic.com/products/black-gabardine-tailored-double-jacket-fuck-dress-code-limited",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "BLACK GABARDINE TAILORED JACKETⅡ (FUCK DRESS CODE) (LIMITED)",
-      "url": "https://porterclassic.com/products/black-gabardine-tailored-jacket%E2%85%B1-fuck-dress-code-limited",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO ONCE UPON A TIME GINZA PEACE PANTS",
-      "url": "https://porterclassic.com/products/painted-sashiko-once-upon-a-time-ginza-peace-pants",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO ONCE UPON A TIME GINZA ZIP UP VEST",
-      "url": "https://porterclassic.com/products/painted-sashiko-once-upon-a-time-ginza-zip-up-vest",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO ONCE UPON A TIME GINZA ZIP UP JACKET",
-      "url": "https://porterclassic.com/products/painted-sashiko-once-upon-a-time-ginza-zip-up-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO ONCE UPON A TIME GINZA ZIP UP PARKA",
-      "url": "https://porterclassic.com/products/painted-sashiko-once-upon-a-time-ginza-zip-up-parka",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO BLUE CATS PEACE PANTS",
-      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-peace-pants",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO BLUE CATS LONG T-SHIRT",
-      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-long-t-shirt",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO BLUE CATS LONG SHIRT",
-      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-long-shirt",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO BLUE CATS ZIP UP VEST",
-      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-zip-up-vest",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO BLUE CATS ZIP UP JACKET",
-      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-zip-up-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "PAINTED SASHIKO BLUE CATS ZIP UP PARKA",
-      "url": "https://porterclassic.com/products/painted-sashiko-blue-cats-zip-up-parka",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "CLASSIC FLANNEL GINGHAM CHECK SHIRT",
-      "url": "https://porterclassic.com/products/classic-flannel-gingham-check-shirt",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "ROLL UP FLANNEL GINGHAM CHECK SHIRT",
-      "url": "https://porterclassic.com/products/roll-up-flannel-gingham-check-shirt-2",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "WEATHER CHINESE DOWN JACKET",
-      "url": "https://porterclassic.com/products/weather-chinese-down-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "CASHMERE MOTORCYCLE JACKET (BABY CASH)",
-      "url": "https://porterclassic.com/products/cashmere-motorcycle-jacket-baby-cash",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "GENTLEMAN'S SHIRT (ALUMO FABRIC 120/2)",
-      "url": "https://porterclassic.com/products/gentlemans-shirt-alumo-fabric-120-2",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "SLEEPERS SHIRT (ALUMO FABRIC 120/2)",
-      "url": "https://porterclassic.com/products/sleepers-shirt-alumo-fabric-120-2",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "SLEEPERS SHIRT (ALUMO FABRIC 120/2) GOLD PEACE CUSTOM (PC GINZA EXCLUSIVE)",
-      "url": "https://porterclassic.com/products/sleepers-shirt-alumo-fabric-120-2-gold-peace-custom-pc-ginza-exclusive",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "GAUZE STOLE (PC SEWING CLUB)",
-      "url": "https://porterclassic.com/products/gauze-stole-pc-sewing-club",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "ROLL UP GAUZE SHIRT (PC SEWING CLUB)",
-      "url": "https://porterclassic.com/products/roll-up-gauze-shirt-pc-sewing-club",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "BUZZ Rickson’s",
-      "type": "신상품·입고",
-      "title": "2026年12月7日再入荷 / Lot No. BR14920 / Type MA-1 SLENDER ORIGINAL SPEC. “BUZZ RICKSON MFG. CO.”",
-      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000536/",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:10:57.907236+00:00"
-    },
-    {
-      "brand": "BUZZ Rickson’s",
-      "type": "신상품·입고",
-      "title": "2026年12月3日再入荷 / Lot No. BR14146 / PEA-COAT “LONG MODEL WOOL LINING NAVAL CLOTHING FACTORY”",
-      "url": "https://store.toyo-enterprise.co.jp/shopdetail/000000000581/",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:10:57.907236+00:00"
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
       "brand": "BUZZ Rickson’s",
@@ -551,17 +1007,9 @@
       "first_seen": "2026-12-08T04:10:57.907236+00:00"
     },
     {
-      "brand": "BUZZ Rickson’s",
-      "type": "신상품·입고",
-      "title": "#NEW ARRIVAL",
-      "url": "https://www.toyo-enterprise.co.jp/tag/new-arrival/",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:10:57.907236+00:00"
-    },
-    {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Indigo Denim Railroad Jacket £595.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko indigo denim railroad jacket",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-indigo-denim-railroad-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -573,8 +1021,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Stone Wash Denim Chino £295.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko stone wash denim chino",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-stone-wash-denim-chino",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -586,8 +1034,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Beetroot Cotton Quarter Zip Sweatshirt £295.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko beetroot cotton quarter zip sweatshirt",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-beetroot-cotton-quarter-zip-sweatshirt",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -599,8 +1047,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Brown Argyle Wool-Alpaca Knitted Polo £445.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko brown argyle wool alpaca knitted polo",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-brown-argyle-wool-alpaca-knitted-polo",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -612,8 +1060,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Snuff Suede Duffle Jacket £1,995.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko snuff suede duffle jacket",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-snuff-suede-duffle-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -625,8 +1073,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Ringer T-Shirt £95.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko ringer t shirt",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-ringer-t-shirt",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -638,8 +1086,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Olive Nylon Coach Jacket £595.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko olive nylon coach jacket",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-olive-nylon-coach-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -651,8 +1099,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Grey Wool Shawl Collar Cardigan £495.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko grey wool shawl collar cardigan",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-grey-wool-shawl-collar-cardigan",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -664,8 +1112,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Chambray Two-Pocket Long Point Collar Shirt £275.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko chambray two pocket long point collar shirt",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-chambray-two-pocket-long-point-collar-shirt",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -677,8 +1125,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Ecru and Brown Breton Mock Neck T-Shirt £175.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko ecru and brown breton mock neck t shirt",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-ecru-and-brown-breton-mock-neck-t-shirt",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -690,7 +1138,7 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "Drake’s by Keiji Kaneko Corduroy Baseball Cap",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-corduroy-baseball-cap",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -703,8 +1151,8 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake’s by Keiji Kaneko Stone Chino £295.00",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko stone chino",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-stone-chino",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
@@ -716,152 +1164,242 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Indigo Selvedge Denim Welder Pant £345.00",
+      "type": "신상품·입고",
+      "title": "indigo selvedge denim welder pant",
       "url": "https://www.drakes.com/collections/new-in/products/indigo-selvedge-denim-welder-pant",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A6H26561-01-250-2_1200x1200.jpg?v=1789660393",
+      "product": true,
+      "price": "345.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Tobacco Canvas Welder Pant £345.00",
+      "type": "신상품·입고",
+      "title": "tobacco canvas welder pant",
       "url": "https://www.drakes.com/collections/new-in/products/tobacco-canvas-welder-pant",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A6H26565-01300_transitional_4_1200x1200.jpg?v=1789660488",
+      "product": true,
+      "price": "345.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Chamula Red Navajo Diamond Shawl Collar Cardigan £785.00",
+      "type": "신상품·입고",
+      "title": "chamula red navajo diamond shawl collar cardigan",
       "url": "https://www.drakes.com/collections/new-in/products/chamula-red-navajo-diamond-shawl-collar-cardigan",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A3D26953-01701-3_1200x1200.jpg?v=1796053772",
+      "product": true,
+      "price": "785.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake's and New Balance Wool Cardigan £495.00",
+      "type": "신상품·입고",
+      "title": "drakes and new balance wool cardigan",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-and-new-balance-wool-cardigan",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A3D26854-01600-1_1200x1200.jpg?v=1794585019",
+      "product": true,
+      "price": "495.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Drake's and New Balance Herringbone Wool Raglan Coat £1,395.00",
+      "type": "신상품·입고",
+      "title": "drakes and new balance herringbone wool raglan coat",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-and-new-balance-herringbone-wool-raglan-coat",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1Q_26845-01_600-2_9e9744e7-e6d5-45f6-960f-2d75dd6aea84_1200x1200.jpg?v=1794246681",
+      "product": true,
+      "price": "1395.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Black Selvedge Denim Mitred Chore Jacket £595.00",
+      "type": "신상품·입고",
+      "title": "black selvedge denim mitred chore jacket",
       "url": "https://www.drakes.com/collections/new-in/products/black-selvedge-denim-mitred-chore-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1B26574-01-100-3_1200x1200.jpg?v=1789487674",
+      "product": true,
+      "price": "595.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Brown Suede Blouson Jacket £1,495.00",
+      "type": "신상품·입고",
+      "title": "brown suede blouson jacket",
       "url": "https://www.drakes.com/collections/new-in/products/brown-suede-blouson-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1H26693-01-300-2_1200x1200.jpg?v=1790078254",
+      "product": true,
+      "price": "1495.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Moss Brushed Shetland Crew Neck Jumper £225.00",
+      "type": "신상품·입고",
+      "title": "moss brushed shetland crew neck jumper 1",
       "url": "https://www.drakes.com/collections/new-in/products/moss-brushed-shetland-crew-neck-jumper-1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A3A21501-29400-3_1200x1200.jpg?v=1791892300",
+      "product": true,
+      "price": "225.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Yuketen Frentaly Black Leather Loafer £755.00",
+      "type": "신상품·입고",
+      "title": "yuketen frentaly black leather loafer",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-frentaly-black-leather-loafer",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF326943-01100-3_1200x1200.jpg?v=1795628969",
+      "product": true,
+      "price": "755.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Grey Birdseye Wool Raglan Coat £1,395.00",
+      "type": "신상품·입고",
+      "title": "grey birdseye wool raglan coat",
       "url": "https://www.drakes.com/collections/new-in/products/grey-birdseye-wool-raglan-coat",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1Q26504-01103-2_1200x1200.jpg?v=1789488027",
+      "product": true,
+      "price": "1395.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Yuketen Hex Eye Brown Leather Boat Shoe £670.00",
+      "type": "신상품·입고",
+      "title": "yuketen hex eye brown leather boat shoe",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-hex-eye-brown-leather-boat-shoe",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF326939-01300-2_1200x1200.jpg?v=1795535511",
+      "product": true,
+      "price": "670.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Tobacco Corduroy Trucker Jacket £695.00",
+      "type": "신상품·입고",
+      "title": "tobacco corduroy trucker jacket",
       "url": "https://www.drakes.com/collections/new-in/products/tobacco-corduroy-trucker-jacket",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1C26517-01-300-2_1200x1200.jpg?v=1790078300",
+      "product": true,
+      "price": "695.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Yuketen Dark Brown Leather Rob's Loafer £640.00",
+      "type": "신상품·입고",
+      "title": "yuketen dark brown leather robs loafer",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-dark-brown-leather-robs-loafer",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF324154-03300-3_5ffb9a7c-0ad3-41ce-bc5e-8d2b2675949d_1200x1200.jpg?v=1795535606",
+      "product": true,
+      "price": "640.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Yuketen Vettore II Snuff Suede Boots £710.00",
+      "type": "신상품·입고",
+      "title": "yuketen vettore ii snuff suede boots",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-vettore-ii-snuff-suede-boots",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF426940-01300-2_5ec718ff-0edc-4849-855f-a4a061d3ad7b_1200x1200.jpg?v=1795629038",
+      "product": true,
+      "price": "710.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Yuketen Sibillini Brown Leather Derby £795.00",
+      "type": "신상품·입고",
+      "title": "yuketen sibillini brown leather derby",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-sibillini-brown-leather-derby",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF426942-01300-3_955fcc07-f76e-43df-86eb-6b4737ec44c9_1200x1200.jpg?v=1795629140",
+      "product": true,
+      "price": "795.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Multi Stripe Cotton Pyjama Set £325.00",
+      "type": "신상품·입고",
+      "title": "multi stripe cotton pyjama set",
       "url": "https://www.drakes.com/collections/new-in/products/multi-stripe-cotton-pyjama-set",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR3AC027680-01-662-3_1200x1200.jpg?v=1795621799",
+      "product": true,
+      "price": "325.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Chamula for Drake's Canary Avocado Merino Jumper £595.00",
+      "type": "신상품·입고",
+      "title": "chamula for drakes canary avocado merino jumper",
       "url": "https://www.drakes.com/collections/new-in/products/chamula-for-drakes-canary-avocado-merino-jumper",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A3D23643-02050-3_fee26849-b63f-460f-bf68-660c4b7b5c2a_1200x1200.jpg?v=1795535485",
+      "product": true,
+      "price": "595.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "Chamula for Drake's Brown Crazy Merino Jumper £840.00",
+      "type": "신상품·입고",
+      "title": "chamula for drakes brown crazy merino jumper",
       "url": "https://www.drakes.com/collections/new-in/products/chamula-for-drakes-brown-crazy-merino-jumper",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A3A26955-02661-3_d0f8c1fa-9a57-49ec-a87e-ab7f6c6c8f4b_1200x1200.jpg?v=1795600244",
+      "product": true,
+      "price": "840.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "Chamula for Drake's Grey Crazy Merino Jumper £840.00",
+      "title": "chamula for drakes grey crazy merino jumper",
       "url": "https://www.drakes.com/collections/new-in/products/chamula-for-drakes-grey-crazy-merino-jumper",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -869,7 +1407,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Green Merino Lambswool Ribbed Knit Scarf £95.00",
+      "title": "rototo green merino lambswool ribbed knit scarf",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-green-merino-lambswool-ribbed-knit-scarf",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -877,7 +1415,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Red Cotton-Wool Ribbed Socks £36.00",
+      "title": "rototo red cotton wool ribbed socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-red-cotton-wool-ribbed-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -885,7 +1423,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Ecru Merino Lambswool Native Socks £48.00",
+      "title": "rototo ecru merino lambswool native socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-ecru-merino-lambswool-native-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -893,7 +1431,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Green and Ecru Reversible Cotton Pile Socks £26.00",
+      "title": "rototo green and ecru reversible cotton pile socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-green-and-ecru-reversible-cotton-pile-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -901,7 +1439,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Burgundy and Ecru Cotton Crew Socks £28.00",
+      "title": "rototo burgundy and ecru cotton crew socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-burgundy-and-ecru-cotton-crew-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -909,7 +1447,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Blue and Yellow Wool Oldschool Work Boot Socks £28.00",
+      "title": "rototo blue and yellow wool oldschool work boot socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-blue-and-yellow-wool-oldschool-work-boot-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -917,7 +1455,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "RoToTo Olive and Ecru Recycled Cotton Crew Socks £27.00",
+      "title": "rototo olive and ecru recycled cotton crew socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-olive-and-ecru-recycled-cotton-crew-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -925,7 +1463,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "Drake's and New Balance Brushed Shetland Crew Neck Jumper £295.00",
+      "title": "drakes and new balance brushed shetland crew neck jumper",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-and-new-balance-brushed-shetland-crew-neck-jumper",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -933,7 +1471,7 @@
     {
       "brand": "Drake’s",
       "type": "룩북",
-      "title": "Drake's and New Balance Block Stripe Geelongora Scarf £245.00",
+      "title": "drakes and new balance block stripe geelongora scarf",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-and-new-balance-block-stripe-geelongora-scarf",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -973,7 +1511,7 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "Drake’s by Keiji Kaneko Snuff Suede Duffle Jacket",
+      "title": "drakes by keiji kaneko snuff suede duffle jacket",
       "url": "https://www.drakes.com/products/drakes-by-keiji-kaneko-snuff-suede-duffle-jacket",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
@@ -1068,6 +1606,14 @@
     },
     {
       "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "detail.html",
+      "url": "https://generique.co.kr/product/detail.html",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+    },
+    {
+      "brand": "Generique",
       "type": "인스타그램",
       "title": "Instagram",
       "url": "https://www.instagram.com/generique_shop",
@@ -1141,66 +1687,106 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : JOEY WAVE - BLACK",
+      "title": "JOEY WAVE - BLACK 75",
       "url": "https://generique.co.kr/product/detail.html?product_no=57&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/5d41ae128049a85d64256d28d9049dbc.jpg",
+      "product": true,
+      "price": "252000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : JOEY MOO - DARK SHADE",
+      "title": "JOEY MOO - DARK SHADE 75",
       "url": "https://generique.co.kr/product/detail.html?product_no=59&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/b7c8cf63b96f0f7ebbd6b5eaf3685313.jpg",
+      "product": true,
+      "price": "271000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : JOEY WOVEN - BLACK",
+      "title": "JOEY WOVEN - BLACK 75",
       "url": "https://generique.co.kr/product/detail.html?product_no=58&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/52cbcefbd2d18f1974111178ec0758a3.jpg",
+      "product": true,
+      "price": "310000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : ROPE WOVEN - BLACK",
+      "title": "ROPE WOVEN - BLACK 75",
       "url": "https://generique.co.kr/product/detail.html?product_no=61&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261031/2f6f63efca19d919750f8dae9cf61cd9.jpg",
+      "product": true,
+      "price": "310000",
+      "currency": "KRW",
+      "availability": "OutOfStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : The Journey Rider Black One Wash",
+      "title": "The Journey Rider Black One Wash 38",
       "url": "https://generique.co.kr/product/detail.html?product_no=62&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261102/91bf96425013cb66f7a243aef81af774.jpg",
+      "product": true,
+      "price": "398000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : The Journey Black One Wash",
+      "title": "The Journey Black One Wash 30",
       "url": "https://generique.co.kr/product/detail.html?product_no=27&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260322/95ec29369be9b4bda6f0bf5244c6aa25.jpg",
+      "product": true,
+      "price": "298000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : The Riviera Black",
+      "title": "The Riviera Black S",
       "url": "https://generique.co.kr/product/detail.html?product_no=60&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261003/d0eff9798f201c1cbb87b269925aef8a.jpg",
+      "product": true,
+      "price": "79000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "상품명 : The Riviera White",
+      "title": "The Riviera White S",
       "url": "https://generique.co.kr/product/detail.html?product_no=54&cate_no=25&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260731/f4c4e405618fa810c300ae855df983c4.jpg",
+      "product": true,
+      "price": "79000",
+      "currency": "KRW",
+      "availability": "InStock"
     },
     {
       "brand": "Generique",
@@ -1331,16 +1917,8 @@
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "상품명 : The Uniform Brown Tropical",
-      "url": "https://generique.co.kr/product/detail.html?product_no=48&cate_no=26&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "Emmeline Fisherman Cardigan Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/emmeline-cable-cardigan-ecru",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1353,7 +1931,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "Emmeline RC Vest Red",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/emmeline-red-cross-vest",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1366,7 +1944,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "Sports Shirt Corduroy Brown",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/sports-shirt-brwon-corduroy",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1379,7 +1957,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Striped Blue/Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-striped-blue-ecru",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1392,7 +1970,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Spaniel",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-spaniel",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1405,7 +1983,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Black",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-black",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1418,7 +1996,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Red",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-red",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1431,7 +2009,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Navy",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-navy",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1444,7 +2022,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "'Habeo' Candle",
       "url": "https://www.brycelandsco.com/collections/all/products/habeo-candle",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1457,7 +2035,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "'Leisure Sports' Rayon Bowling Blouson",
       "url": "https://www.brycelandsco.com/collections/all/products/leisure-sports-rayon-bowling-blouson",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1470,7 +2048,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "'Leisure Sports' Rayon Sports Shirt",
       "url": "https://www.brycelandsco.com/collections/all/products/leisure-sports-rayon-sports-shirt",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1483,7 +2061,7 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Bowie  Ring/US 8",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-bowie-ring",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1496,147 +2074,237 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Ching Sih Ring/US 8.5",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-ching-sih-ring-us-8-5",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http:Liquid error (snippets/social-meta-tags line 8): invalid url input",
+      "product": true,
+      "price": "3680.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Ching Sih Ring/US 9.5",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-ching-sih-ring-us-9-5",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http:Liquid error (snippets/social-meta-tags line 8): invalid url input",
+      "product": true,
+      "price": "3680.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Chrome Rider Ring/US 7.5",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-chrome-rider-ring-us-7-5",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http:Liquid error (snippets/social-meta-tags line 8): invalid url input",
+      "product": true,
+      "price": "3880.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Cigar Band Ring/US 8",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-cigar-band-ring",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/cigarring-01.jpg?v=1717060113&width=1920",
+      "product": true,
+      "price": "3360.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Cufflinks",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-cufflinks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/cufflink-01.jpg?v=1717060235&width=1920",
+      "product": true,
+      "price": "1200.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Hesus Ring/US 8",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-hesus-ring-us-8",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http:Liquid error (snippets/social-meta-tags line 8): invalid url input",
+      "product": true,
+      "price": "3680.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Pipe",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-pipe-pendant",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/pipe-03.jpg?v=1717061489&width=1920",
+      "product": true,
+      "price": "3040.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Pipe Tamper",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-pipe-tamper",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/pipetamper-01.jpg?v=1717061461&width=1920",
+      "product": true,
+      "price": "800.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Skull Bracelet",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-skull-bracelet",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/skulbracelet01.jpg?v=1717061589&width=1920",
+      "product": true,
+      "price": "3000.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Skull Keychain",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-skull-keychain",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/keychain-01.jpg?v=1717061575&width=1920",
+      "product": true,
+      "price": "2400.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Skull Necklace",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-skull-necklace",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/necklace-01.jpg?v=1717061617&width=1920",
+      "product": true,
+      "price": "3200.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Skull Pendant",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-skull-pendant",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/skullpendant-02.jpg?v=1717062690&width=1920",
+      "product": true,
+      "price": "1480.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Square Signet Ring/US 6",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-square-signet-ring",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/Skull1.png?v=1721031546&width=1920",
+      "product": true,
+      "price": "2980.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "13 Lucky Monkey Stash Kit",
       "url": "https://www.brycelandsco.com/collections/all/products/13-lucky-monkey-stash-kit",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/stashkit-01.jpg?v=1717061804&width=1920",
+      "product": true,
+      "price": "1200.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-ecru",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/RollneckJumper_Ecru_01.jpg?v=1795837906&width=1920",
+      "product": true,
+      "price": "3180.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Charcoal",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-charcoal",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/RollneckJumper_DarkGrey_01.jpg?v=1771218477&width=1920",
+      "product": true,
+      "price": "3180.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "Cable-Knit Rollneck Pullover Charcoal",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/cable-knit-rollneck-pullover-charcoal",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/DSC4280.jpg?v=1758788982&width=1920",
+      "product": true,
+      "price": "4980.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "룩북",
+      "type": "신상품·입고",
       "title": "Cable-Knit Rollneck Pullover Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/cable-knit-rollneck-pullover-ecru",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/DSC4286.jpg?v=1758789130&width=1920",
+      "product": true,
+      "price": "4980.0",
+      "currency": "HKD",
+      "availability": "InStock"
     },
     {
       "brand": "BRYCELAND'S",
