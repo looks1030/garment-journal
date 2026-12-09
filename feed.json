@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:55:15.119374+00:00",
+  "updated": "2026-12-09T00:14:16.197743+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -1487,6 +1487,14 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
+      "title": "L",
+      "url": "https://www.drakes.com/products/rototo-grey-merino-lambswool-native-socks?variant=54444855525589",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-09T00:14:16.197743+00:00"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
       "title": "Orange Solid Wool Fringed Scarf",
       "url": "https://www.drakes.com/products/orange-solid-wool-fringed-scarf",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
@@ -1505,14 +1513,6 @@
       "type": "신상품·입고",
       "title": "Blue Lambswool Ribbed Knitted Gloves",
       "url": "https://www.drakes.com/products/blue-lambswool-ribbed-knitted-gloves",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "신상품·입고",
-      "title": "drakes by keiji kaneko snuff suede duffle jacket",
-      "url": "https://www.drakes.com/products/drakes-by-keiji-kaneko-snuff-suede-duffle-jacket",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
@@ -1687,6 +1687,32 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
+      "title": "ROPE WOVEN - BLACK 75",
+      "url": "https://generique.co.kr/product/detail.html?product_no=61&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261031/2f6f63efca19d919750f8dae9cf61cd9.jpg",
+      "product": true,
+      "price": "310000",
+      "currency": "KRW",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "JOEY WOVEN - BLACK 75",
+      "url": "https://generique.co.kr/product/detail.html?product_no=58&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/52cbcefbd2d18f1974111178ec0758a3.jpg",
+      "product": true,
+      "price": "310000",
+      "currency": "KRW",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
       "title": "JOEY WAVE - BLACK 75",
       "url": "https://generique.co.kr/product/detail.html?product_no=57&cate_no=25&display_group=1",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1709,32 +1735,6 @@
       "price": "271000",
       "currency": "KRW",
       "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "JOEY WOVEN - BLACK 75",
-      "url": "https://generique.co.kr/product/detail.html?product_no=58&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/52cbcefbd2d18f1974111178ec0758a3.jpg",
-      "product": true,
-      "price": "310000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "ROPE WOVEN - BLACK 75",
-      "url": "https://generique.co.kr/product/detail.html?product_no=61&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261031/2f6f63efca19d919750f8dae9cf61cd9.jpg",
-      "product": true,
-      "price": "310000",
-      "currency": "KRW",
-      "availability": "OutOfStock"
     },
     {
       "brand": "Generique",
