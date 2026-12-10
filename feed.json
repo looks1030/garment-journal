@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:14:16.197743+00:00",
+  "updated": "2026-12-10T00:22:37.978387+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -632,7 +632,7 @@
       "product": true,
       "price": "121000",
       "currency": "JPY",
-      "availability": "InStock"
+      "availability": "OutOfStock"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -1009,26 +1009,65 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "drakes by keiji kaneko indigo denim railroad jacket",
-      "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-indigo-denim-railroad-jacket",
+      "title": "chambray two pocket long point collar shirt",
+      "url": "https://www.drakes.com/collections/new-in/products/chambray-two-pocket-long-point-collar-shirt",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1B_26785-01_250-1_a47f2f4a-46a7-4095-b7a6-8d34df85132a_1200x1200.jpg?v=1795448990",
+      "first_seen": "2026-12-10T00:22:37.978387+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A4Q26675-01200-2_1200x1200.jpg?v=1787658938",
       "product": true,
-      "price": "595.00",
+      "price": "275.00",
       "currency": "GBP",
       "availability": "InStock"
     },
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "drakes by keiji kaneko stone wash denim chino",
-      "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-stone-wash-denim-chino",
+      "title": "navy gingham cotton pyjama set",
+      "url": "https://www.drakes.com/collections/new-in/products/navy-gingham-cotton-pyjama-set",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-10T00:22:37.978387+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR3AC027677-01253-3_1200x1200.jpg?v=1796744991",
+      "product": true,
+      "price": "325.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "denim raglan work coat",
+      "url": "https://www.drakes.com/collections/new-in/products/denim-raglan-work-coat",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-10T00:22:37.978387+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1B26580-01-250-3_1200x1200.jpg?v=1790769103",
+      "product": true,
+      "price": "795.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "Epperson Mountaineering Green Leisure Tote",
+      "url": "https://www.drakes.com/collections/new-in/products/epperson-mountaineering-green-leisure-tote",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-10T00:22:37.978387+00:00",
+      "image": "https://www.drakes.com/cdn/shop/files/DR1AM224158-03401-1_1024x.jpg?v=1796745009",
+      "product": true,
+      "price": "205.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko snuff suede duffle jacket",
+      "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-snuff-suede-duffle-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A6B_26788-01-250-1_7d37a66c-c44c-4f87-812a-f7fe282c1f0a_1200x1200.jpg?v=1795449296",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1U26786-01300Kaneko-2_1200x1200.jpg?v=1796226639",
       "product": true,
-      "price": "295.00",
+      "price": "1995.00",
       "currency": "GBP",
       "availability": "InStock"
     },
@@ -1040,6 +1079,19 @@
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
       "image": "http://www.drakes.com/cdn/shop/files/DR2A5M26784-01700-1_1200x1200.jpg?v=1795693800",
+      "product": true,
+      "price": "295.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "drakes by keiji kaneko stone wash denim chino",
+      "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-stone-wash-denim-chino",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A6B_26788-01-250-1_7d37a66c-c44c-4f87-812a-f7fe282c1f0a_1200x1200.jpg?v=1795449296",
       "product": true,
       "price": "295.00",
       "currency": "GBP",
@@ -1061,13 +1113,13 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "drakes by keiji kaneko snuff suede duffle jacket",
-      "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-snuff-suede-duffle-jacket",
+      "title": "drakes by keiji kaneko indigo denim railroad jacket",
+      "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-indigo-denim-railroad-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1U26786-01300Kaneko-2_1200x1200.jpg?v=1796226639",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1B_26785-01_250-1_a47f2f4a-46a7-4095-b7a6-8d34df85132a_1200x1200.jpg?v=1795448990",
       "product": true,
-      "price": "1995.00",
+      "price": "595.00",
       "currency": "GBP",
       "availability": "InStock"
     },
@@ -1346,55 +1398,35 @@
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "yuketen sibillini brown leather derby",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-sibillini-brown-leather-derby",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR1AF426942-01300-3_955fcc07-f76e-43df-86eb-6b4737ec44c9_1200x1200.jpg?v=1795629140",
-      "product": true,
-      "price": "795.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "multi stripe cotton pyjama set",
       "url": "https://www.drakes.com/collections/new-in/products/multi-stripe-cotton-pyjama-set",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR3AC027680-01-662-3_1200x1200.jpg?v=1795621799",
-      "product": true,
-      "price": "325.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "chamula for drakes canary avocado merino jumper",
       "url": "https://www.drakes.com/collections/new-in/products/chamula-for-drakes-canary-avocado-merino-jumper",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A3D23643-02050-3_fee26849-b63f-460f-bf68-660c4b7b5c2a_1200x1200.jpg?v=1795535485",
-      "product": true,
-      "price": "595.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "chamula for drakes brown crazy merino jumper",
       "url": "https://www.drakes.com/collections/new-in/products/chamula-for-drakes-brown-crazy-merino-jumper",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A3A26955-02661-3_d0f8c1fa-9a57-49ec-a87e-ab7f6c6c8f4b_1200x1200.jpg?v=1795600244",
-      "product": true,
-      "price": "840.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
@@ -1441,38 +1473,6 @@
       "type": "룩북",
       "title": "rototo burgundy and ecru cotton crew socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-burgundy-and-ecru-cotton-crew-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo blue and yellow wool oldschool work boot socks",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-blue-and-yellow-wool-oldschool-work-boot-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo olive and ecru recycled cotton crew socks",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-olive-and-ecru-recycled-cotton-crew-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "drakes and new balance brushed shetland crew neck jumper",
-      "url": "https://www.drakes.com/collections/new-in/products/drakes-and-new-balance-brushed-shetland-crew-neck-jumper",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "drakes and new balance block stripe geelongora scarf",
-      "url": "https://www.drakes.com/collections/new-in/products/drakes-and-new-balance-block-stripe-geelongora-scarf",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
