@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:22:37.978387+00:00",
+  "updated": "2026-12-11T00:18:49.383966+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -507,6 +507,19 @@
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
+      "title": "TWEED STRIPE CLASSIC JACKET - CHARCOAL GRAY / S",
+      "url": "https://porterclassic.com/products/tweed-stripe-classic-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-11T00:18:49.383966+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/CLASSSIC_JKT.png?v=1792571292&width=1920",
+      "product": true,
+      "price": "145200",
+      "currency": "JPY",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
       "title": "TWEED STRIPE CLASSIC PANTS - CHARCOAL GRAY / S",
       "url": "https://porterclassic.com/products/tweed-stripe-classic-pants",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -780,15 +793,10 @@
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "PC RIDERS JACKET W / LOVE & PEACE SILVER - BLACK / S",
+      "title": "pc riders jacket w love peace silver 1",
       "url": "https://porterclassic.com/products/pc-riders-jacket-w-love-peace-silver-1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:55:15.119374+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/RIDERS_BK_SLV.png?v=1788940948&width=1920",
-      "product": true,
-      "price": "495000",
-      "currency": "JPY",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -899,14 +907,6 @@
       "type": "신상품·입고",
       "title": "gene kelly chinos 2026aw",
       "url": "https://porterclassic.com/products/gene-kelly-chinos-2026aw",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:55:15.119374+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "disney pc aloha collection aloha long shirt the aristocats",
-      "url": "https://porterclassic.com/products/disney-pc-aloha-collection-aloha-long-shirt-the-aristocats",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
@@ -1479,42 +1479,42 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "RoToTo Grey Merino Lambswool Native Socks",
-      "url": "https://www.drakes.com/products/rototo-grey-merino-lambswool-native-socks",
+      "title": "Blue Solid Wool Fringed Scarf",
+      "url": "https://www.drakes.com/products/blue-solid-wool-fringed-scarf",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-11T00:18:49.383966+00:00"
     },
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "L",
-      "url": "https://www.drakes.com/products/rototo-grey-merino-lambswool-native-socks?variant=54444855525589",
+      "title": "Epperson Mountaineering Clay Large Climb Pack",
+      "url": "https://www.drakes.com/products/epperson-mountaineering-clay-large-climb-pack",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-09T00:14:16.197743+00:00"
+      "first_seen": "2026-12-11T00:18:49.383966+00:00"
     },
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "Orange Solid Wool Fringed Scarf",
-      "url": "https://www.drakes.com/products/orange-solid-wool-fringed-scarf",
+      "title": "Brown 'No Ball Games' Merino Wool Baseball Cap",
+      "url": "https://www.drakes.com/products/brown-no-ball-games-merino-wool-baseball-cap",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-11T00:18:49.383966+00:00"
     },
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "Green Ribbed Merino Donegal Knit Cap",
-      "url": "https://www.drakes.com/products/dr1ag1-21581-02-400",
+      "title": "Orange and Green Stripe Geelongora Ribbed Knit Cap",
+      "url": "https://www.drakes.com/products/orange-and-green-stripe-geelongora-ribbed-knit-cap",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-11T00:18:49.383966+00:00"
     },
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "Blue Lambswool Ribbed Knitted Gloves",
-      "url": "https://www.drakes.com/products/blue-lambswool-ribbed-knitted-gloves",
+      "title": "brown suede blouson jacket",
+      "url": "https://www.drakes.com/products/brown-suede-blouson-jacket",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
+      "first_seen": "2026-12-11T00:18:49.383966+00:00"
     },
     {
       "brand": "Generique",
