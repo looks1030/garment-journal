@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:18:49.383966+00:00",
+  "updated": "2026-12-12T00:12:43.737742+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -1687,6 +1687,32 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
+      "title": "The Journey Rider Indigo Used Wash 38",
+      "url": "https://generique.co.kr/product/detail.html?product_no=42&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-12T00:12:43.737742+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260531/395eb0ac87d61008ab2d9d8850b14764.jpg",
+      "product": true,
+      "price": "458000",
+      "currency": "KRW",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "The Baguette Olive Drab 30",
+      "url": "https://generique.co.kr/product/detail.html?product_no=37&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-12T00:12:43.737742+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260508/68201dd8c0efaf7b0b28b7fd0590250a.jpg",
+      "product": true,
+      "price": "287000",
+      "currency": "KRW",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
       "title": "ROPE WOVEN - BLACK 75",
       "url": "https://generique.co.kr/product/detail.html?product_no=61&cate_no=25&display_group=1",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1759,32 +1785,6 @@
       "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260322/95ec29369be9b4bda6f0bf5244c6aa25.jpg",
       "product": true,
       "price": "298000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "The Riviera Black S",
-      "url": "https://generique.co.kr/product/detail.html?product_no=60&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261003/d0eff9798f201c1cbb87b269925aef8a.jpg",
-      "product": true,
-      "price": "79000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "The Riviera White S",
-      "url": "https://generique.co.kr/product/detail.html?product_no=54&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260731/f4c4e405618fa810c300ae855df983c4.jpg",
-      "product": true,
-      "price": "79000",
       "currency": "KRW",
       "availability": "InStock"
     },
@@ -1919,6 +1919,19 @@
     {
       "brand": "BRYCELAND'S",
       "type": "신상품·입고",
+      "title": "Shaggy Shetland Fair Isle Sweater Slate",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/shaggy-shetland-sweater-fair-isle-blue",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-12T00:12:43.737742+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/FairisleKnitJumper_01.jpg?v=1785322014&width=1920",
+      "product": true,
+      "price": "2180.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "신상품·입고",
       "title": "Emmeline Fisherman Cardigan Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/emmeline-cable-cardigan-ecru",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -2002,19 +2015,6 @@
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
       "image": "https://www.brycelandsco.com/cdn/shop/files/ADN5917.jpg?v=1758776975&width=1920",
-      "product": true,
-      "price": "3180.0",
-      "currency": "HKD",
-      "availability": "InStock"
-    },
-    {
-      "brand": "BRYCELAND'S",
-      "type": "신상품·입고",
-      "title": "RAF Rollneck Pullover Navy",
-      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-navy",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://www.brycelandsco.com/cdn/shop/files/ADN5923.jpg?v=1758776789&width=1920",
       "product": true,
       "price": "3180.0",
       "currency": "HKD",
@@ -2257,6 +2257,19 @@
     {
       "brand": "BRYCELAND'S",
       "type": "신상품·입고",
+      "title": "RAF Rollneck Pullover Navy",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-navy",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/ADN5923.jpg?v=1758776789&width=1920",
+      "product": true,
+      "price": "3180.0",
+      "currency": "HKD",
+      "availability": "InStock"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-ecru",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -2295,16 +2308,11 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "Cable-Knit Rollneck Pullover Ecru",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/cable-knit-rollneck-pullover-ecru",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://www.brycelandsco.com/cdn/shop/files/DSC4286.jpg?v=1758789130&width=1920",
-      "product": true,
-      "price": "4980.0",
-      "currency": "HKD",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "BRYCELAND'S",
@@ -2343,14 +2351,6 @@
       "type": "룩북",
       "title": "Frogged Button Shirt II Viyella Cream",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/frogged-button-shirt-ii-viyella-cream",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "BRYCELAND'S",
-      "type": "룩북",
-      "title": "USN Deck Pants Denim",
-      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/usn-deck-pants-denim",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
