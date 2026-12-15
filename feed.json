@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:12:08.314981+00:00",
+  "updated": "2026-12-15T00:23:57.317747+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -1061,6 +1061,58 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
+      "title": "brown suede blouson jacket",
+      "url": "https://www.drakes.com/collections/new-in/products/brown-suede-blouson-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1H26693-01-300-2_1200x1200.jpg?v=1790078254",
+      "product": true,
+      "price": "1495.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "indigo selvedge denim welder pant",
+      "url": "https://www.drakes.com/collections/new-in/products/indigo-selvedge-denim-welder-pant",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A6H26561-01-250-2_1200x1200.jpg?v=1789660393",
+      "product": true,
+      "price": "345.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "black selvedge denim mitred chore jacket",
+      "url": "https://www.drakes.com/collections/new-in/products/black-selvedge-denim-mitred-chore-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1B26574-01-100-3_1200x1200.jpg?v=1789487674",
+      "product": true,
+      "price": "595.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "tobacco corduroy trucker jacket",
+      "url": "https://www.drakes.com/collections/new-in/products/tobacco-corduroy-trucker-jacket",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1C26517-01-300-2_1200x1200.jpg?v=1790078300",
+      "product": true,
+      "price": "695.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
       "title": "drakes by keiji kaneko snuff suede duffle jacket",
       "url": "https://www.drakes.com/collections/new-in/products/drakes-by-keiji-kaneko-snuff-suede-duffle-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1217,19 +1269,6 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "indigo selvedge denim welder pant",
-      "url": "https://www.drakes.com/collections/new-in/products/indigo-selvedge-denim-welder-pant",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A6H26561-01-250-2_1200x1200.jpg?v=1789660393",
-      "product": true,
-      "price": "345.00",
-      "currency": "GBP",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "신상품·입고",
       "title": "tobacco canvas welder pant",
       "url": "https://www.drakes.com/collections/new-in/products/tobacco-canvas-welder-pant",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1282,32 +1321,6 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "black selvedge denim mitred chore jacket",
-      "url": "https://www.drakes.com/collections/new-in/products/black-selvedge-denim-mitred-chore-jacket",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1B26574-01-100-3_1200x1200.jpg?v=1789487674",
-      "product": true,
-      "price": "595.00",
-      "currency": "GBP",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "신상품·입고",
-      "title": "brown suede blouson jacket",
-      "url": "https://www.drakes.com/collections/new-in/products/brown-suede-blouson-jacket",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1H26693-01-300-2_1200x1200.jpg?v=1790078254",
-      "product": true,
-      "price": "1495.00",
-      "currency": "GBP",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "신상품·입고",
       "title": "moss brushed shetland crew neck jumper 1",
       "url": "https://www.drakes.com/collections/new-in/products/moss-brushed-shetland-crew-neck-jumper-1",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1354,19 +1367,6 @@
       "image": "http://www.drakes.com/cdn/shop/files/DR1AF326939-01300-2_1200x1200.jpg?v=1795535511",
       "product": true,
       "price": "670.00",
-      "currency": "GBP",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "신상품·입고",
-      "title": "tobacco corduroy trucker jacket",
-      "url": "https://www.drakes.com/collections/new-in/products/tobacco-corduroy-trucker-jacket",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1C26517-01-300-2_1200x1200.jpg?v=1790078300",
-      "product": true,
-      "price": "695.00",
       "currency": "GBP",
       "availability": "InStock"
     },
