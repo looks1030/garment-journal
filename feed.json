@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:23:57.317747+00:00",
+  "updated": "2026-12-16T00:24:45.446045+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -528,7 +528,8 @@
       "product": true,
       "price": "99000",
       "currency": "JPY",
-      "availability": "OutOfStock"
+      "availability": "InStock",
+      "event": "재입고"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -605,19 +606,6 @@
       "image": "https://porterclassic.com/cdn/shop/files/TAHITIAN_DREAM_MULTI.png?v=1792571258&width=1920",
       "product": true,
       "price": "77000",
-      "currency": "JPY",
-      "availability": "InStock"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
-      "title": "ROLL UP ORGANIC CORDUROY SHIRT -2025AW- - WHITE / XXL",
-      "url": "https://porterclassic.com/products/roll-up-organic-corduroy-shirt",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:55:15.119374+00:00",
-      "image": "https://porterclassic.com/cdn/shop/files/CE045636-F9CE-4649-A9C2-6FBE4533EAA7.png?v=1760505337&width=1920",
-      "product": true,
-      "price": "39600",
       "currency": "JPY",
       "availability": "InStock"
     },
@@ -793,10 +781,15 @@
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "pc riders jacket w love peace silver 1",
+      "title": "PC RIDERS JACKET W / LOVE & PEACE SILVER - BLACK / S",
       "url": "https://porterclassic.com/products/pc-riders-jacket-w-love-peace-silver-1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:55:15.119374+00:00"
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:55:15.119374+00:00",
+      "image": "https://porterclassic.com/cdn/shop/files/RIDERS_BK_SLV.png?v=1788940948&width=1920",
+      "product": true,
+      "price": "495000",
+      "currency": "JPY",
+      "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -911,6 +904,14 @@
       "first_seen": "2026-12-08T04:55:15.119374+00:00"
     },
     {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "disney pc aloha collection aloha long shirt the aristocats",
+      "url": "https://porterclassic.com/products/disney-pc-aloha-collection-aloha-long-shirt-the-aristocats",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-16T00:24:45.446045+00:00"
+    },
+    {
       "brand": "BUZZ Rickson’s",
       "type": "인스타그램",
       "title": "BUZZ RICKSON’S（バズリクソンズ）の2025年新作カタログが完成いたしました。それに伴っ",
@@ -1005,6 +1006,32 @@
       "url": "https://www.instagram.com/p/Cx5WNA_PqYV/",
       "note": "이전 수집 정보 · 현재 미확인",
       "first_seen": "2026-12-08T04:10:57.907236+00:00"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "Epperson Mountaineering Sandstone and Coffee Large Climb Tote",
+      "url": "https://www.drakes.com/collections/new-in/products/epperson-mountaineering-sandstone-and-coffee-large-climb-tote",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-16T00:24:45.446045+00:00",
+      "image": "https://www.drakes.com/cdn/shop/files/DR1AM224156-05300-1_cdbf19cf-ee3f-49ae-995e-23fba8cb6a28_1024x.jpg?v=1797342575",
+      "product": true,
+      "price": "185.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "new balance luxe suede cocoa made in uk 991v1 trainers",
+      "url": "https://www.drakes.com/collections/new-in/products/new-balance-luxe-suede-cocoa-made-in-uk-991v1-trainers",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-16T00:24:45.446045+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF226813-01300-3_1200x1200.jpg?v=1797335841",
+      "product": true,
+      "price": "220.00",
+      "currency": "GBP",
+      "availability": "InStock"
     },
     {
       "brand": "Drake’s",
@@ -1372,29 +1399,19 @@
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "yuketen dark brown leather robs loafer",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-dark-brown-leather-robs-loafer",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR1AF324154-03300-3_5ffb9a7c-0ad3-41ce-bc5e-8d2b2675949d_1200x1200.jpg?v=1795535606",
-      "product": true,
-      "price": "640.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "yuketen vettore ii snuff suede boots",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-vettore-ii-snuff-suede-boots",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR1AF426940-01300-2_5ec718ff-0edc-4849-855f-a4a061d3ad7b_1200x1200.jpg?v=1795629038",
-      "product": true,
-      "price": "710.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
@@ -1457,22 +1474,6 @@
       "type": "룩북",
       "title": "rototo ecru merino lambswool native socks",
       "url": "https://www.drakes.com/collections/new-in/products/rototo-ecru-merino-lambswool-native-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo green and ecru reversible cotton pile socks",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-green-and-ecru-reversible-cotton-pile-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo burgundy and ecru cotton crew socks",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-burgundy-and-ecru-cotton-crew-socks",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
