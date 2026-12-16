@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:24:45.446045+00:00",
+  "updated": "2026-12-16T23:43:28.001831+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -528,8 +528,7 @@
       "product": true,
       "price": "99000",
       "currency": "JPY",
-      "availability": "InStock",
-      "event": "재입고"
+      "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -1010,6 +1009,45 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
+      "title": "paraboot avoriaz ebony tumbled leather boot",
+      "url": "https://www.drakes.com/collections/new-in/products/paraboot-avoriaz-ebony-tumbled-leather-boot",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-16T23:43:28.001831+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF425989-05100-2_1200x1200.jpg?v=1797349697",
+      "product": true,
+      "price": "480.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "paraboot avoriaz congo brown suede hiking boot",
+      "url": "https://www.drakes.com/collections/new-in/products/paraboot-avoriaz-congo-brown-suede-hiking-boot",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-16T23:43:28.001831+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF425989-04300-2_1200x1200.jpg?v=1797349736",
+      "product": true,
+      "price": "480.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
+      "title": "paraboot clusaz bark brown leather derby",
+      "url": "https://www.drakes.com/collections/new-in/products/paraboot-clusaz-bark-brown-leather-derby",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-16T23:43:28.001831+00:00",
+      "image": "http://www.drakes.com/cdn/shop/files/DR1AF426958-01300-3_1200x1200.jpg?v=1797421715",
+      "product": true,
+      "price": "450.00",
+      "currency": "GBP",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Drake’s",
+      "type": "신상품·입고",
       "title": "Epperson Mountaineering Sandstone and Coffee Large Climb Tote",
       "url": "https://www.drakes.com/collections/new-in/products/epperson-mountaineering-sandstone-and-coffee-large-climb-tote",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1278,7 +1316,7 @@
       "product": true,
       "price": "75.00",
       "currency": "GBP",
-      "availability": "InStock"
+      "availability": "OutOfStock"
     },
     {
       "brand": "Drake’s",
@@ -1360,42 +1398,27 @@
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "yuketen frentaly black leather loafer",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-frentaly-black-leather-loafer",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR1AF326943-01100-3_1200x1200.jpg?v=1795628969",
-      "product": true,
-      "price": "755.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "grey birdseye wool raglan coat",
       "url": "https://www.drakes.com/collections/new-in/products/grey-birdseye-wool-raglan-coat",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1Q26504-01103-2_1200x1200.jpg?v=1789488027",
-      "product": true,
-      "price": "1395.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "yuketen hex eye brown leather boat shoe",
       "url": "https://www.drakes.com/collections/new-in/products/yuketen-hex-eye-brown-leather-boat-shoe",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR1AF326939-01300-2_1200x1200.jpg?v=1795535511",
-      "product": true,
-      "price": "670.00",
-      "currency": "GBP",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "Drake’s",
@@ -1455,35 +1478,11 @@
     },
     {
       "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo green merino lambswool ribbed knit scarf",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-green-merino-lambswool-ribbed-knit-scarf",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo red cotton wool ribbed socks",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-red-cotton-wool-ribbed-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
-      "type": "룩북",
-      "title": "rototo ecru merino lambswool native socks",
-      "url": "https://www.drakes.com/collections/new-in/products/rototo-ecru-merino-lambswool-native-socks",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "Blue Solid Wool Fringed Scarf",
-      "url": "https://www.drakes.com/products/blue-solid-wool-fringed-scarf",
+      "title": "Navy Gingham Cotton Pyjama Set",
+      "url": "https://www.drakes.com/products/navy-gingham-cotton-pyjama-set",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-11T00:18:49.383966+00:00"
+      "first_seen": "2026-12-16T23:43:28.001831+00:00"
     },
     {
       "brand": "Drake’s",
@@ -1504,10 +1503,10 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "Orange and Green Stripe Geelongora Ribbed Knit Cap",
-      "url": "https://www.drakes.com/products/orange-and-green-stripe-geelongora-ribbed-knit-cap",
+      "title": "Green and Blue Stripe Geelongora Ribbed Knit Cap",
+      "url": "https://www.drakes.com/products/green-and-blue-stripe-geelongora-ribbed-knit-cap",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-11T00:18:49.383966+00:00"
+      "first_seen": "2026-12-16T23:43:28.001831+00:00"
     },
     {
       "brand": "Drake’s",
