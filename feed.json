@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:41:51.871826+00:00",
+  "updated": "2026-12-19T23:39:42.490664+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -411,8 +411,7 @@
       "product": true,
       "price": "561000",
       "currency": "JPY",
-      "availability": "InStock",
-      "event": "재입고"
+      "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -724,8 +723,7 @@
       "product": true,
       "price": "1375000",
       "currency": "JPY",
-      "availability": "InStock",
-      "event": "재입고"
+      "availability": "InStock"
     },
     {
       "brand": "PORTER CLASSIC",
