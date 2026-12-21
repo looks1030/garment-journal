@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:48:46.499683+00:00",
+  "updated": "2026-12-21T23:45:58.751822+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -1130,7 +1130,7 @@
       "url": "https://www.drakes.com/collections/new-in/products/brown-suede-blouson-jacket",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "http://www.drakes.com/cdn/shop/files/DR2A1H26693-01-300-2_1200x1200.jpg?v=1790078254",
+      "image": "http://www.drakes.com/cdn/shop/files/DR2A1H26693-01-300-1_1200x1200.jpg?v=1790077938",
       "product": true,
       "price": "1495.00",
       "currency": "GBP",
@@ -1687,6 +1687,58 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
+      "title": "The Poet Norwegian Red 40",
+      "url": "https://generique.co.kr/product/detail.html?product_no=66&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261221/1d1a879fc0b332bff006f327b48d7de0.jpg",
+      "product": true,
+      "price": "1468000",
+      "currency": "KRW",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "The Poet Pale Sun 40",
+      "url": "https://generique.co.kr/product/detail.html?product_no=65&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261221/34c4fadc9878a794881c14ace4ce535f.jpg",
+      "product": true,
+      "price": "1468000",
+      "currency": "KRW",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "The Regent II Gun Club Tweed Beige 38",
+      "url": "https://generique.co.kr/product/detail.html?product_no=63&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261221/d5097e539bc2fe5d037be3b9f6c271cc.jpg",
+      "product": true,
+      "price": "1270000",
+      "currency": "KRW",
+      "availability": "InStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "The Regent II Undyed Brown Plaid 38",
+      "url": "https://generique.co.kr/product/detail.html?product_no=64&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261221/f0308bbb29337cd373d6db1e84f1640b.jpg",
+      "product": true,
+      "price": "1320000",
+      "currency": "KRW",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
       "title": "The Journey Rider Indigo Used Wash 38",
       "url": "https://generique.co.kr/product/detail.html?product_no=42&cate_no=25&display_group=1",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1739,58 +1791,6 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
-      "title": "JOEY WAVE - BLACK 75",
-      "url": "https://generique.co.kr/product/detail.html?product_no=57&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/5d41ae128049a85d64256d28d9049dbc.jpg",
-      "product": true,
-      "price": "252000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "JOEY MOO - DARK SHADE 75",
-      "url": "https://generique.co.kr/product/detail.html?product_no=59&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/b7c8cf63b96f0f7ebbd6b5eaf3685313.jpg",
-      "product": true,
-      "price": "271000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "The Journey Rider Black One Wash 38",
-      "url": "https://generique.co.kr/product/detail.html?product_no=62&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261102/91bf96425013cb66f7a243aef81af774.jpg",
-      "product": true,
-      "price": "398000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "The Journey Black One Wash 30",
-      "url": "https://generique.co.kr/product/detail.html?product_no=27&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260322/95ec29369be9b4bda6f0bf5244c6aa25.jpg",
-      "product": true,
-      "price": "298000",
-      "currency": "KRW",
-      "availability": "InStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
       "title": "1",
       "url": "https://generique.co.kr/product/list.html?cate_no=25&page=1",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
@@ -1819,6 +1819,14 @@
       "url": "https://generique.co.kr/product/list.html?cate_no=25&page=4",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "5",
+      "url": "https://generique.co.kr/product/list.html?cate_no=25&page=5",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00"
     },
     {
       "brand": "Generique",
@@ -1871,48 +1879,40 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
+      "title": "상품명 : The Poet Norwegian Red",
+      "url": "https://generique.co.kr/product/detail.html?product_no=66&cate_no=26&display_group=1",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "상품명 : The Poet Pale Sun",
+      "url": "https://generique.co.kr/product/detail.html?product_no=65&cate_no=26&display_group=1",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "상품명 : The Regent II Gun Club Tweed Beige",
+      "url": "https://generique.co.kr/product/detail.html?product_no=63&cate_no=26&display_group=1",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
+      "title": "상품명 : The Regent II Undyed Brown Plaid",
+      "url": "https://generique.co.kr/product/detail.html?product_no=64&cate_no=26&display_group=1",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-21T23:45:58.751822+00:00"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
       "title": "상품명 : The Journey Rider Black One Wash",
       "url": "https://generique.co.kr/product/detail.html?product_no=62&cate_no=26&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "상품명 : The Journey Rider Indigo Used Wash",
-      "url": "https://generique.co.kr/product/detail.html?product_no=42&cate_no=26&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "상품명 : The Regent Brown Donegal Tweed",
-      "url": "https://generique.co.kr/product/detail.html?product_no=22&cate_no=26&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "상품명 : The Regent Beige Donegal Tweed",
-      "url": "https://generique.co.kr/product/detail.html?product_no=23&cate_no=26&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "상품명 : The Frontier One Wash",
-      "url": "https://generique.co.kr/product/detail.html?product_no=55&cate_no=26&display_group=1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "상품명 : The Uniform Naval Navy",
-      "url": "https://generique.co.kr/product/detail.html?product_no=49&cate_no=26&display_group=1",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
