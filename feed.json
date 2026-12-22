@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:45:58.751822+00:00",
+  "updated": "2026-12-22T23:47:06.036301+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -606,7 +606,7 @@
       "product": true,
       "price": "77000",
       "currency": "JPY",
-      "availability": "InStock"
+      "availability": "OutOfStock"
     },
     {
       "brand": "PORTER CLASSIC",
@@ -1511,10 +1511,10 @@
     {
       "brand": "Drake’s",
       "type": "신상품·입고",
-      "title": "brown suede blouson jacket",
-      "url": "https://www.drakes.com/products/brown-suede-blouson-jacket",
+      "title": "black waxed coverall jacket",
+      "url": "https://www.drakes.com/products/black-waxed-coverall-jacket",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-11T00:18:49.383966+00:00"
+      "first_seen": "2026-12-22T23:47:06.036301+00:00"
     },
     {
       "brand": "Generique",
