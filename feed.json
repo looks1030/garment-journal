@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:47:53.955663+00:00",
+  "updated": "2026-12-24T23:47:33.467428+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -1687,6 +1687,19 @@
     {
       "brand": "Generique",
       "type": "신상품·입고",
+      "title": "ROPE SUEDE - SAND GREY 75",
+      "url": "https://generique.co.kr/product/detail.html?product_no=68&cate_no=25&display_group=1",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-24T23:47:33.467428+00:00",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261224/b175ff778926b7481376c5728ade2e5b.webp",
+      "product": true,
+      "price": "252000",
+      "currency": "KRW",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "Generique",
+      "type": "신상품·입고",
       "title": "The Poet Norwegian Red 40",
       "url": "https://generique.co.kr/product/detail.html?product_no=66&cate_no=25&display_group=1",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1769,24 +1782,11 @@
       "url": "https://generique.co.kr/product/detail.html?product_no=61&cate_no=25&display_group=1",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261031/2f6f63efca19d919750f8dae9cf61cd9.jpg",
+      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20261224/ef1f00ebc24ea9a149f6e43472f4620c.webp",
       "product": true,
       "price": "310000",
       "currency": "KRW",
       "availability": "OutOfStock"
-    },
-    {
-      "brand": "Generique",
-      "type": "신상품·입고",
-      "title": "JOEY WOVEN - BLACK 75",
-      "url": "https://generique.co.kr/product/detail.html?product_no=58&cate_no=25&display_group=1",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://ecimg.cafe24img.com/pg2372b21805699088/generique/web/product/big/20260916/52cbcefbd2d18f1974111178ec0758a3.jpg",
-      "product": true,
-      "price": "310000",
-      "currency": "KRW",
-      "availability": "InStock"
     },
     {
       "brand": "Generique",
