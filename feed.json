@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:43:01.577035+00:00",
+  "updated": "2026-12-26T23:42:01.758050+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -809,14 +809,6 @@
     {
       "brand": "PORTER CLASSIC",
       "type": "신상품·입고",
-      "title": "leather drug store jacket w silver buttons 1",
-      "url": "https://porterclassic.com/products/leather-drug-store-jacket-w-silver-buttons-1",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:55:15.119374+00:00"
-    },
-    {
-      "brand": "PORTER CLASSIC",
-      "type": "신상품·입고",
       "title": "leather drug store jacket w silver buttons",
       "url": "https://porterclassic.com/products/leather-drug-store-jacket-w-silver-buttons",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
@@ -909,6 +901,14 @@
       "url": "https://porterclassic.com/products/disney-pc-aloha-collection-aloha-long-shirt-the-aristocats",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-16T00:24:45.446045+00:00"
+    },
+    {
+      "brand": "PORTER CLASSIC",
+      "type": "신상품·입고",
+      "title": "disney pc scarf collection silk scarf the aristocats",
+      "url": "https://porterclassic.com/products/disney-pc-scarf-collection-silk-scarf-the-aristocats",
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-26T23:42:01.758050+00:00"
     },
     {
       "brand": "BUZZ Rickson’s",
