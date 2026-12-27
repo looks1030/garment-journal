@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:42:01.758050+00:00",
+  "updated": "2026-12-27T23:42:20.684709+00:00",
   "status": [
     "OLD JOE: 45개 / 상품 확인 0개 / 수집 오류 0",
     "PORTER CLASSIC: 45개 / 상품 확인 30개 / 수집 오류 0",
@@ -1919,6 +1919,32 @@
     {
       "brand": "BRYCELAND'S",
       "type": "신상품·입고",
+      "title": "Brent Jacket Suede Dark Brown",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/brent-jacket-suede-dark-brown",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-27T23:42:20.684709+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/SuedeJacket_Brown_01.jpg?v=1797651288&width=1920",
+      "product": true,
+      "price": "19800.0",
+      "currency": "HKD",
+      "availability": "InStock"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "신상품·입고",
+      "title": "Brent Jacket Black",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/brent-jacket-black",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-27T23:42:20.684709+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/ADN1362.jpg?v=1758869147&width=1920",
+      "product": true,
+      "price": "19800.0",
+      "currency": "HKD",
+      "availability": "OutOfStock"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "신상품·입고",
       "title": "Shaggy Shetland Fair Isle Sweater Slate",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/shaggy-shetland-sweater-fair-isle-blue",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -1989,32 +2015,6 @@
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00",
       "image": "https://www.brycelandsco.com/cdn/shop/files/ADN5905.jpg?v=1758776852&width=1920",
-      "product": true,
-      "price": "3180.0",
-      "currency": "HKD",
-      "availability": "InStock"
-    },
-    {
-      "brand": "BRYCELAND'S",
-      "type": "신상품·입고",
-      "title": "RAF Rollneck Pullover Black",
-      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-black",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://www.brycelandsco.com/cdn/shop/files/RollneckJumper_Black_01.jpg?v=1795837940&width=1920",
-      "product": true,
-      "price": "3180.0",
-      "currency": "HKD",
-      "availability": "InStock"
-    },
-    {
-      "brand": "BRYCELAND'S",
-      "type": "신상품·입고",
-      "title": "RAF Rollneck Pullover Red",
-      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-red",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://www.brycelandsco.com/cdn/shop/files/ADN5917.jpg?v=1758776975&width=1920",
       "product": true,
       "price": "3180.0",
       "currency": "HKD",
@@ -2257,6 +2257,32 @@
     {
       "brand": "BRYCELAND'S",
       "type": "신상품·입고",
+      "title": "RAF Rollneck Pullover Black",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-black",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/RollneckJumper_Black_01.jpg?v=1795837940&width=1920",
+      "product": true,
+      "price": "3180.0",
+      "currency": "HKD",
+      "availability": "InStock"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "신상품·입고",
+      "title": "RAF Rollneck Pullover Red",
+      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-red",
+      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00",
+      "image": "https://www.brycelandsco.com/cdn/shop/files/ADN5917.jpg?v=1758776975&width=1920",
+      "product": true,
+      "price": "3180.0",
+      "currency": "HKD",
+      "availability": "InStock"
+    },
+    {
+      "brand": "BRYCELAND'S",
+      "type": "신상품·입고",
       "title": "RAF Rollneck Pullover Navy",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-navy",
       "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
@@ -2282,29 +2308,19 @@
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "RAF Rollneck Pullover Charcoal",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/raf-rollneck-pullover-charcoal",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://www.brycelandsco.com/cdn/shop/files/RollneckJumper_DarkGrey_01.jpg?v=1771218477&width=1920",
-      "product": true,
-      "price": "3180.0",
-      "currency": "HKD",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "BRYCELAND'S",
-      "type": "신상품·입고",
+      "type": "룩북",
       "title": "Cable-Knit Rollneck Pullover Charcoal",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/cable-knit-rollneck-pullover-charcoal",
-      "note": "상품 구조화 데이터 · 옵션별 가격/재고는 원문 확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00",
-      "image": "https://www.brycelandsco.com/cdn/shop/files/DSC4280.jpg?v=1758788982&width=1920",
-      "product": true,
-      "price": "4980.0",
-      "currency": "HKD",
-      "availability": "InStock"
+      "note": "공식 사이트 링크 · 실제 발매일 미확인",
+      "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
     {
       "brand": "BRYCELAND'S",
@@ -2335,22 +2351,6 @@
       "type": "룩북",
       "title": "Cable-Knit Crewneck Pullover Inchiostro",
       "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/cable-knit-crewneck-pullover-inchiostro",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "BRYCELAND'S",
-      "type": "룩북",
-      "title": "Cable-Knit Crewneck Pullover Black",
-      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/cable-knit-crewneck-pullover-black",
-      "note": "공식 사이트 링크 · 실제 발매일 미확인",
-      "first_seen": "2026-12-08T04:49:15.428313+00:00"
-    },
-    {
-      "brand": "BRYCELAND'S",
-      "type": "룩북",
-      "title": "Frogged Button Shirt II Viyella Cream",
-      "url": "https://www.brycelandsco.com/collections/new-arrival-items/products/frogged-button-shirt-ii-viyella-cream",
       "note": "공식 사이트 링크 · 실제 발매일 미확인",
       "first_seen": "2026-12-08T04:49:15.428313+00:00"
     },
